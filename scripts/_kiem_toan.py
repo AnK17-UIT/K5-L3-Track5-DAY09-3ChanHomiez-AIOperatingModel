@@ -1,4 +1,4 @@
-"""Hàm dùng chung cho Lab 9++ (kiểm toán bộ máy quản trị AI). Chỉ thư viện chuẩn Python.
+"""Hàm dùng chung cho Lab 9 phần B (kiểm toán bộ máy quản trị AI). Chỉ thư viện chuẩn Python.
 
 Mọi phép ngẫu nhiên dùng hạt giống HAT_GIONG: chạy lại ra đúng số cũ."""
 import json

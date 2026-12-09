@@ -1,6 +1,6 @@
 # Báo cáo thường niên quản trị AI năm 2026 · CaseCo (tài liệu giả định)
 
-> Bối cảnh: Phòng Rủi ro AI (tuyến 2) soạn báo cáo này để trình Hội đồng quản trị tháng 12/2026. Nhóm đóng vai kiểm toán viên nội bộ độc lập (tuyến 3). Có đoạn đúng chuẩn, có đoạn sai hoặc che giấu. Đối chiếu với `ket-qua/kt1` đến `kt5` và dữ liệu trong `du-lieu/`. Ghi số các đoạn có lỗi vào mục 6 của `tra-loi.md`, kèm lý do ngắn.
+> Bối cảnh: Phòng Rủi ro AI (tuyến 2) soạn báo cáo này để trình Hội đồng quản trị tháng 12/2026. Nhóm đóng vai kiểm toán viên nội bộ độc lập (tuyến 3). Có đoạn đúng chuẩn, có đoạn sai hoặc che giấu. Đối chiếu với `ket-qua/kt1` đến `kt4` và dữ liệu trong `du-lieu/`. Ghi số các đoạn có lỗi vào mục 5 của `tra-loi.md`, kèm lý do ngắn.
 
 **[1]** Chính sách quản trị AI được ban hành tháng 1/2026. Ủy ban Quản trị AI do Giám đốc Rủi ro làm Chủ tịch, có quyền phê duyệt hệ thống cấp 3 và quyền dừng hệ thống đang chạy.
 

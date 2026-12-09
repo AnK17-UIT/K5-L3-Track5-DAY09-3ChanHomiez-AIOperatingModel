@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 9++ câu 3 · Ủy ban có thành nút thắt cổ chai không?
+"""Lab 9 phần B câu 2 · Ủy ban có thành nút thắt cổ chai không?
 
 120 đề xuất đến trong năm 2026 (tiep-nhan-12-thang.csv). Mô phỏng tất định hai cách tổ chức:
   MOT_CUA  mọi đề xuất chờ Ủy ban AI họp 30 ngày một lần, mỗi phiên xử lý tối đa 6 hồ sơ, đến trước xử lý trước;
@@ -7,7 +7,7 @@
              CAP_1 do chủ hệ thống duyệt trong 2 ngày.
 Phiên họp rơi vào ngày thứ 30, 60, ... (hoặc 7, 14, ...) tính từ 1/1/2026; hồ sơ nộp đúng ngày họp được xét luôn.
 Thời hạn cam kết (SLA, ngày): CAP_3 45, CAP_2 21, CAP_1 7, CAM 14. Quét sức chứa phiên Ủy ban 6..14 cho MOT_CUA.
-Cách dùng: python3 scripts/kt3_hang_doi.py"""
+Cách dùng: python3 scripts/kt2_hang_doi.py"""
 from datetime import date
 
 from _kiem_toan import doc_kt, ghi, p90, pct, r2, utf8
@@ -65,7 +65,7 @@ def main():
           "mot_cua": a, "phan_tang": b, "quet_suc_chua_mot_cua": quet,
           "suc_chua_toi_thieu_dat_10pct": dat[0] if dat else None,
           "qua_sla_thap_nhat_khi_quet": min(quet.values())}
-    md = ["# Câu 3 · Hàng chờ phê duyệt", "", f"{len(ho_so)} hồ sơ: " + ", ".join(f"{c} {n}" for c, n in kq["den_theo_cap"].items()), ""]
+    md = ["# Câu 2 · Hàng chờ phê duyệt", "", f"{len(ho_so)} hồ sơ: " + ", ".join(f"{c} {n}" for c, n in kq["den_theo_cap"].items()), ""]
     for ten, x in (("MỘT CỬA (mọi hồ sơ lên Ủy ban)", a), ("PHÂN TẦNG", b)):
         md += [f"## {ten}", "", "| Cấp | n | Chờ TB (ngày) | p90 | Quá SLA |", "|---|---|---|---|---|"]
         md += [f"| {c} | {x[c]['n']} | {x[c]['cho_tb']:.2f} | {x[c]['p90']} | {x[c]['qua_sla_pct']:.2f}% |" for c in CAP + ["TONG"]]
@@ -74,7 +74,7 @@ def main():
     md += [f"| {s} | {v:.2f}% |" for s, v in quet.items()]
     md += ["", "Sức chứa tối thiểu để quá SLA ≤ 10%: " + (str(kq["suc_chua_toi_thieu_dat_10pct"]) if dat else
            f"KHÔNG ĐẠT ở mức nào (tốt nhất {kq['qua_sla_thap_nhat_khi_quet']:.2f}%)")]
-    ghi("kt3-hang-doi", kq, md)
+    ghi("kt2-hang-doi", kq, md)
 
 
 if __name__ == "__main__":

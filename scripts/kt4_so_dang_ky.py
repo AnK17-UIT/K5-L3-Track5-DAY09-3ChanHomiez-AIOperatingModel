@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 9++ câu 5 · Sổ đăng ký còn đúng với production không?
+"""Lab 9 phần B câu 4 · Sổ đăng ký còn đúng với production không?
 
 So so-dang-ky-hien-hanh.csv với trien-khai.csv (nhật ký triển khai; bản có tháng mới nhất của mỗi hệ thống
 là bản đang chạy) tại tháng kiểm toán 2026-12. Bốn loại sai lệch:
@@ -7,7 +7,7 @@ là bản đang chạy) tại tháng kiểm toán 2026-12. Bốn loại sai lệ
   LECH_BAN   phiên bản đang chạy khác phiên bản đã thẩm định;
   DOI_MUC_DICH  mục đích đang chạy khác mục đích đã thẩm định (quy tắc: đổi mục đích phải thẩm định lại);
   NGOAI_SO   đang chạy production nhưng không có trong sổ.
-Cách dùng: python3 scripts/kt5_so_dang_ky.py"""
+Cách dùng: python3 scripts/kt4_so_dang_ky.py"""
 from _kiem_toan import THANG_KT, THANG_TOI_DA, doc_kt, ghi, pct, thang, utf8
 
 
@@ -44,7 +44,7 @@ def main():
         "so_con_dung_pct": pct(len(so) - len(loi), len(so)),
         "chi_tiet": loi,
     }
-    md = ["# Câu 5 · Sổ đăng ký so với production", "", f"Tháng kiểm toán {THANG_KT}, {len(so)} hệ thống trong sổ.", "",
+    md = ["# Câu 4 · Sổ đăng ký so với production", "", f"Tháng kiểm toán {THANG_KT}, {len(so)} hệ thống trong sổ.", "",
           f"- Quá hạn thẩm định lại: {len(kq['qua_han'])} ({', '.join(kq['qua_han'])})",
           f"- Lệch phiên bản: {len(kq['lech_ban'])} ({', '.join(kq['lech_ban'])})",
           f"- Đổi mục đích chưa thẩm định: {len(kq['doi_muc_dich'])} ({', '.join(kq['doi_muc_dich'])})",
@@ -53,7 +53,7 @@ def main():
           "", "| Mã | Hệ thống | Sai lệch |", "|---|---|---|"]
     md += [f"| {m} | {so[m]['he_thong']} | {'; '.join(ds)} |" for m, ds in sorted(loi.items())]
     md += [f"| {x['ma']} | {x['he_thong']} | NGOAI_SO («{x['muc_dich']}») |" for x in kq["ngoai_so"]]
-    ghi("kt5-so-dang-ky", kq, md)
+    ghi("kt4-so-dang-ky", kq, md)
 
 
 if __name__ == "__main__":

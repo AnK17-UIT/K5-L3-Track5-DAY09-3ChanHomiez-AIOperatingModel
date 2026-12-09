@@ -70,11 +70,9 @@ flowchart LR
 | 2:10–2:45 | **Capstone**: sổ đăng ký AI, chính sách AI bản phác thảo; mục Ngày 9 của Charter | [`capstone/khung-ai/so-dang-ky-ai.csv`](capstone/khung-ai/so-dang-ky-ai.csv), [`capstone/khung-ai/chinh-sach-ai.md`](capstone/khung-ai/chinh-sach-ai.md), [`capstone/van-hanh/charter-v0.md`](capstone/van-hanh/charter-v0.md) |
 | 2:45–3:00 | Bàn giao: bình chọn lại, phiếu ra lớp | Phiếu giấy |
 
-**Sau buổi, trước Ngày 10 (nhóm, ~90 phút, cộng thêm):** Lab 9+ governance-as-code biến quy tắc phân cấp thành cổng kiểm tự động cho `tiep-nhan.csv`. Làm theo [`gac/README.md`](gac/README.md); nếu chưa quen dòng lệnh, đọc [handout 24](docs/handouts/24-huong-dan-gac-cho-nguoi-khong-lap-trinh.md).
+**Sau buổi, trước Ngày 10 (nhóm, ~75 phút): Lab 9 phần B, kiểm toán bộ máy (30 điểm).** Nhóm đóng vai kiểm toán nội bộ cuối năm 2026. Việc gồm bốn phần: đo độ đồng thuận khi phân cấp, mô phỏng hàng chờ Ủy ban, tìm dấu hiệu "đóng dấu", đối chiếu sổ đăng ký với production. Cuối cùng, nhóm bắt lỗi một báo cáo thường niên đẹp quá mức. Làm theo [`ngay-09/lab-9-kiem-toan/README.md`](ngay-09/lab-9-kiem-toan/README.md), ghi vào [`tra-loi.md`](ngay-09/lab-9-kiem-toan/tra-loi.md).
 
-**Sau buổi, cộng thêm (nhóm, ~115 phút):** Lab 9++ kiểm toán bộ máy quản trị AI. Nhóm đóng vai kiểm toán nội bộ cuối năm 2026: dò AI bóng tối, đo độ đồng thuận khi phân cấp, mô phỏng hàng chờ Ủy ban, tìm dấu hiệu "đóng dấu", đối chiếu sổ với production, bắt lỗi một báo cáo thường niên đẹp quá mức, và thử giao việc phân cấp cho LLM bằng phản hồi thật của Claude. Làm theo [`ngay-09/lab-9-cong/README.md`](ngay-09/lab-9-cong/README.md), ghi vào [`tra-loi.md`](ngay-09/lab-9-cong/tra-loi.md).
-
-## Lab 9 · Tiếp nhận và sổ đăng ký (50 phút)
+## Lab 9 phần A · Tiếp nhận và sổ đăng ký (50 phút)
 
 Bốn phiếu trong [`du-lieu/de-xuat-tiep-nhan.md`](du-lieu/de-xuat-tiep-nhan.md), quy tắc trong [`du-lieu/quy-tac-phan-cap.md`](du-lieu/quy-tac-phan-cap.md). Chạy `python3 scripts/kiem_tiep_nhan.py` sau mỗi bước; script ghi `ket-qua/so-dang-ky-lab.md`.
 
@@ -102,9 +100,7 @@ Xem thêm [quy định khi làm bài](RULES.md).
 
 ## Chấm điểm
 
-- **Lab 9 (nhóm, 100 điểm):** ba chu trình 30 · Sàng lọc cấm 10 · Phân cấp 15 · Phê duyệt và bằng chứng 15 · Đánh giá tác động 20 · Ghi chép 10.
-- **Lab 9+ governance-as-code (nhóm, cộng thêm, 100 điểm):** policy 50 · test 25 · cổng 15 · gói bằng chứng 10. Hướng dẫn: [`gac/README.md`](gac/README.md).
-- **Lab 9++ kiểm toán (nhóm, cộng thêm, 100 điểm):** thẻ vai 5 · AI bóng tối 15 · đồng thuận 15 · hàng chờ 15 · thách thức 15 · sổ và production 10 · governance theatre 15 · LLM phân cấp 10. Hướng dẫn: [`ngay-09/lab-9-cong/README.md`](ngay-09/lab-9-cong/README.md).
+- **Lab 9 (nhóm, 100 điểm):** phần A trên lớp 70 (ba chu trình 20 · Sàng lọc cấm 8 · Phân cấp 10 · Phê duyệt và bằng chứng 10 · Đánh giá tác động 16 · Ghi chép 6) + phần B kiểm toán sau buổi 30 (đồng thuận 6 · hàng chờ 6 · thách thức 6 · sổ và production 4 · governance theatre 8).
 - **Capstone (nhóm):** sổ đăng ký AI, chính sách AI và mục Ngày 9 của Charter; đánh giá tác động cho hệ thống rủi ro cao nhất nộp ở Checkpoint 2 (Ngày 10).
 - **Phiếu ra lớp (cá nhân, trên giấy):** một câu, 0/1/2.
 - **Sau buổi (cá nhân, LMS):** [handout 23](docs/handouts/23-phieu-ra-lop-va-bai-ve-nha.md).
@@ -129,12 +125,12 @@ TEAM.md              phân công, vai từng chu trình CHECKPOINTS.md     đầ
 RULES.md             quy định khi làm bài          check_setup.py     kiểm tra môi trường
 docs/lab/            hướng dẫn học viên và đồng hồ Lab 9 (mở bằng trình duyệt)
 docs/handouts/       hướng dẫn Lab 9, phiếu ra lớp và bài về nhà
-du-lieu/             sơ đồ tổ chức, vai, quy tắc phân cấp, 4 phiếu tiếp nhận, hồ sơ DriverFast v2, hai bản tóm tắt
-ngay-09/             ba-tuyen.csv, cam-su-dung.md, hoi-dong.md, tiep-nhan.csv, danh-gia-tac-dong.md, lab-9.md
+du-lieu/             sơ đồ tổ chức, vai, quy tắc phân cấp, 4 phiếu tiếp nhận, hồ sơ DriverFast v2, hai bản tóm tắt; kiem-toan/ cho phần B
+ngay-09/             ba-tuyen.csv, cam-su-dung.md, hoi-dong.md, tiep-nhan.csv, danh-gia-tac-dong.md, lab-9.md · lab-9-kiem-toan/ (phần B)
 capstone/            khung-ai/so-dang-ky-ai.csv, chinh-sach-ai.md, danh-gia-tac-dong.md · van-hanh/charter-v0.md (mục Ngày 9)
-scripts/             kiem_ba_tuyen.py · kiem_cam.py · kiem_hoi_dong.py · kiem_tiep_nhan.py · kiem_danh_gia.py · kiem_so_dang_ky.py
+scripts/             kiem_ba_tuyen.py · kiem_cam.py · kiem_hoi_dong.py · kiem_tiep_nhan.py · kiem_danh_gia.py · kiem_so_dang_ky.py · kt1–kt4 (phần B)
 labkit/              python3 -m labkit [--capstone]
-ket-qua/             sổ đăng ký của Lab 9 do script ghi ra
+ket-qua/             sổ đăng ký của Lab 9 và kết quả kt1–kt4 của phần B do script ghi ra
 ```
 
 <details>

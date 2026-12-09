@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Lab 9++ câu 2 · Quy tắc phân cấp có cho cùng một đáp án không?
+"""Lab 9 phần B câu 1 · Quy tắc phân cấp có cho cùng một đáp án không?
 
 12 nhóm cùng phân cấp 20 đề xuất (phan-cap-cac-nhom.csv) theo cùng quy-tac-phan-cap.md.
 Tính Fleiss kappa, khoảng tin cậy 95% bootstrap theo đề xuất (hạt giống 9, 1000 lần),
 kappa theo từng cấp, độ đồng thuận P_i của từng đề xuất và cặp cấp hay bị nhầm với nhau.
-Cách dùng: python3 scripts/kt2_dong_thuan.py"""
+Cách dùng: python3 scripts/kt1_dong_thuan.py"""
 import random
 from collections import Counter, defaultdict
 from itertools import combinations
@@ -71,7 +71,7 @@ def main():
         "ty_le_phieu_khop_tham_chieu": pct(khop, N * n),
         "tung_de_xuat": tung,
     }
-    md = ["# Câu 2 · Đồng thuận phân cấp giữa 12 nhóm", "",
+    md = ["# Câu 1 · Đồng thuận phân cấp giữa 12 nhóm", "",
           f"- Fleiss κ = {k:.2f}, khoảng tin cậy 95% bootstrap [{ci[0]:.2f}; {ci[1]:.2f}] → mức «{kq['muc_landis_koch']}» (Landis–Koch)",
           f"- Phiếu khớp cấp tham chiếu: {kq['ty_le_phieu_khop_tham_chieu']:.2f}%",
           f"- Đề xuất đồng thuận thấp nhất: {thap['ma']} {thap['ten']} (P_i = {thap['P_i']:.2f})",
@@ -81,7 +81,7 @@ def main():
     md += ["", "| Mã | Tên | Tham chiếu | Phiếu 12 nhóm | P_i |", "|---|---|---|---|---|"]
     md += [f"| {x['ma']} | {x['ten']} | {x['tham_chieu']} | {', '.join(f'{a} {b}' for a, b in x['phieu'].items())} | {x['P_i']:.2f} |"
            for x in sorted(tung, key=lambda x: x["P_i"])]
-    ghi("kt2-dong-thuan", kq, md)
+    ghi("kt1-dong-thuan", kq, md)
 
 
 if __name__ == "__main__":

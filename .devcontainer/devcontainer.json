@@ -1,6 +1,4 @@
 {
-  "name": "Lab 9 governance-as-code",
-  "image": "mcr.microsoft.com/devcontainers/python:3.12",
-  "postCreateCommand": "bash .devcontainer/cai-opa.sh",
-  "customizations": { "vscode": { "extensions": ["tsandall.opa"] } }
+  "name": "Ngày 9 AI Operating Model (Python 3.12)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12"
 }

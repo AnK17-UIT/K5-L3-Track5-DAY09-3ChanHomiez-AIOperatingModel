@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Lab 9++ câu 4 · Ủy ban và tuyến 2 có thách thức thật không?
+"""Lab 9 phần B câu 3 · Ủy ban và tuyến 2 có thách thức thật không?
 
 bien-ban-uy-ban.csv: 12 phiên năm 2026. So nửa đầu (phiên 1–6) với nửa sau (7–12): tỷ lệ duyệt,
 số phút và số câu hỏi trên mỗi hồ sơ. phat-hien-kiem-dinh.csv: 40 phát hiện của Nhóm Kiểm định.
 Quy tắc chấp nhận rủi ro: phát hiện CAO và TB chỉ được chấp nhận bởi người phê duyệt của cấp hệ thống
 (UB_AI cho CAP_3; RR_AI hoặc UB_AI cho CAP_2, cấp lấy ở so-dang-ky-hien-hanh.csv); phát hiện THAP thì
 chủ hệ thống (CHU_HT) được tự chấp nhận.
-Cách dùng: python3 scripts/kt4_thach_thuc.py"""
+Cách dùng: python3 scripts/kt3_thach_thuc.py"""
 from _kiem_toan import doc_kt, ghi, pct, r2, utf8
 
 DUOC_CHAP_NHAN = {"CAP_3": {"UB_AI"}, "CAP_2": {"RR_AI", "UB_AI"}}
@@ -49,7 +49,7 @@ def main():
         "doi_mo_hinh_pct": pct(doi, len(ph)),
         "vi_pham": vi_pham,
     }
-    md = ["# Câu 4 · Thách thức thực chất", "",
+    md = ["# Câu 3 · Thách thức thực chất", "",
           "| Chỉ số | Phiên 1–6 | Phiên 7–12 |", "|---|---|---|",
           f"| Số hồ sơ | {a['so_ho_so']} | {b['so_ho_so']} |",
           f"| Tỷ lệ duyệt | {a['duyet_pct']:.2f}% | {b['duyet_pct']:.2f}% |",
@@ -62,7 +62,7 @@ def main():
           f"- Chấp nhận rủi ro sai thẩm quyền: {len(vi_pham)} ({', '.join(f'{k} {v}' for k, v in kq['vi_pham_theo_nguoi'].items())})",
           "", "| Phát hiện | Hệ thống | Cấp | Mức | Người chấp nhận |", "|---|---|---|---|---|"]
     md += [f"| {v['ma']} | {v['he_thong']} | {v['cap']} | {v['muc_do']} | {v['nguoi_chap_nhan']} |" for v in vi_pham]
-    ghi("kt4-thach-thuc", kq, md)
+    ghi("kt3-thach-thuc", kq, md)
 
 
 if __name__ == "__main__":
