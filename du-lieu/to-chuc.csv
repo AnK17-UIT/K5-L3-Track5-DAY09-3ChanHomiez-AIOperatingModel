@@ -1,0 +1,10 @@
+ma,chuc_danh,bao_cao_cho,mo_ta
+CO_DONG,Đại hội đồng cổ đông,,Bầu Hội đồng quản trị; không tham gia điều hành
+HDQT,Hội đồng quản trị,CO_DONG,Cơ quan quản trị cao nhất; chịu trách nhiệm cuối cùng về quản trị và khẩu vị rủi ro
+UB_KT,Ủy ban Kiểm toán thuộc HĐQT,HDQT,Giám sát kiểm toán nội bộ và hệ thống kiểm soát nội bộ
+CEO,Tổng giám đốc,HDQT,Điều hành toàn công ty
+CTO,Giám đốc Công nghệ,CEO,Quản lý Nhóm Khoa học dữ liệu và Kỹ thuật nền tảng
+COO,Giám đốc Vận hành,CEO,"Quản lý Vận hành tài xế, Tuyển dụng tài xế, Chăm sóc khách hàng"
+CPO,Giám đốc Sản phẩm,CEO,Quản lý sản phẩm cho khách hàng và tài xế
+CRO,Giám đốc Rủi ro,CEO,"Quản lý Phòng Quản lý rủi ro, Phòng Rủi ro AI, Nhóm Kiểm định mô hình"
+GC,Giám đốc Pháp chế,CEO,"Quản lý Pháp chế, Tuân thủ và Cán bộ bảo vệ dữ liệu cá nhân"

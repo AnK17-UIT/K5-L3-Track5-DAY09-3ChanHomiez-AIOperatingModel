@@ -1,0 +1,20 @@
+# Tự kiểm cho học viên: chạy test Rego và cổng tiếp nhận mỗi lần push.
+# Điểm chính thức do team chấm chạy lại trên máy của họ, không lấy từ CI này.
+name: governance-gate
+on: [push, pull_request]
+jobs:
+  cong:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: open-policy-agent/setup-opa@v2
+        with:
+          version: latest
+      - name: Kiểm cú pháp và test Rego
+        run: |
+          opa check gac/policy
+          opa test gac/policy -v --fail-on-empty
+      - name: Sinh hồ sơ và chạy cổng
+        run: |
+          python3 gac/tao_ho_so.py
+          python3 gac/cong.py --goi

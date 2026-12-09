@@ -1,0 +1,13 @@
+# Ghi chép Lab 9
+
+> Người chạy ghi. Mỗi câu hai đến bốn câu văn, dùng ví dụ từ `ngay-09/tiep-nhan.csv` hoặc `ket-qua/so-dang-ky-lab.md`.
+
+## Ba câu
+
+- Đề xuất nào nhóm phân cấp khác nhau lúc đầu, và quy tắc nào giải quyết: …
+- Nếu Ủy ban Quản trị AI chỉ có 30 phút mỗi tháng, sổ đăng ký và quy tắc phân cấp giúp Ủy ban thế nào: …
+- Với BonusFit, bằng chứng nào khó có nhất, và vì sao: …
+
+## Nguồn đã kiểm lại
+
+- …

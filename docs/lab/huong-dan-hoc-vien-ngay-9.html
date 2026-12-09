@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngày 9 · Bộ máy quản trị AI · Hướng dẫn học viên</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--ink:#13233A;--paper:#F6F4EE;--card:#FDFCF9;--line:#DAD5C8;--teal:#0F7B76;--tealsoft:#E3EFEC;--orange:#E08A3C;--orangesoft:#F8E8D6;--rust:#A2541A;--body:#46505E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:32px 24px 80px}
+nav{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14px}
+nav b{font:700 13px 'Be Vietnam Pro',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+nav a{color:var(--body);text-decoration:none;padding:6px 10px;border-radius:6px;line-height:1.35}
+nav a:hover{background:var(--card);color:var(--ink)}
+nav button{margin-top:10px;font:600 14px 'Inter',Arial,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 12px;cursor:pointer;color:var(--ink);text-align:left}
+.progress{margin-top:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.progress .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}
+.progress .bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+main{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px 48px}
+h1,h2,h3{font-family:'Be Vietnam Pro',Arial,sans-serif;line-height:1.25}
+h1{font-size:34px;margin:0 0 6px}
+h1+p{color:var(--body);margin-top:0}
+h2{font-size:24px;margin:44px 0 12px;padding-top:20px;border-top:2px solid var(--line);scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px;scroll-margin-top:16px}
+p{margin:10px 0}
+code,.mono{font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:.92em;background:#EFECE4;border-radius:4px;padding:1px 5px}
+pre{background:var(--ink);color:#E3E9EE;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.5 ui-monospace,'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;background:var(--tealsoft);font-weight:600}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+td:empty{height:34px}
+tr.break td{background:#F1EEE6;color:var(--body)}
+.act{display:inline-block;background:var(--orangesoft);color:var(--rust);font-weight:600;border-radius:6px;padding:0 7px;font-size:.9em}
+ul.tasks{list-style:none;padding-left:4px}
+li.task{display:flex;gap:10px;align-items:flex-start;margin:6px 0}
+li.task input{margin-top:5px;accent-color:var(--teal);width:16px;height:16px;flex:none}
+li.task.done span{color:var(--body);text-decoration:line-through;text-decoration-color:var(--line)}
+.note{background:var(--tealsoft);border-radius:10px;padding:12px 16px;margin:14px 0}
+.warn{background:var(--orangesoft);border-radius:10px;padding:12px 16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.box{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.box h3{margin:0 0 6px;font-size:16px}
+.box p{margin:4px 0;font-size:14.5px;color:var(--body)}
+.box .n{font:800 13px 'Be Vietnam Pro',Arial,sans-serif;color:var(--teal);letter-spacing:.06em;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;background:#fff}
+details summary{cursor:pointer;font-weight:600}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}pre{white-space:pre-wrap}nav{position:static}main{padding:24px}.grid{grid-template-columns:1fr}}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .layout{display:block;padding:0}
+  nav{display:none}
+  main{border:0;padding:0}
+  h2{break-after:avoid}
+  table,tr,.box,details{break-inside:avoid}
+  details{border:0;padding:0} details>*{display:block}
+  pre{background:#f3f3f3;color:#000}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav aria-label="Mục lục">
+<b>Mục lục</b>
+<a href="#tong-quan">Hôm nay bạn làm gì</a><a href="#truoc">Trước buổi học</a><a href="#lich">Lịch buổi học</a><a href="#ma">Mã dùng chung</a><a href="#c1">Chu trình 1 · Ba tuyến</a><a href="#c2">Chu trình 2 · Chính sách, tiếp nhận</a><a href="#c3">Chu trình 3 · Ủy ban quyết định</a><a href="#lab">Lab 9 · Tiếp nhận và sổ đăng ký</a><a href="#cap">Capstone</a><a href="#nop">Nộp bài và chấm điểm</a><a href="#ai">Dùng trợ lý AI thế nào</a><a href="#go-roi">Gỡ rối</a>
+<div class="progress"><span id="prog-text">Đã xong 0 việc</span><div class="bar"><i id="prog-bar"></i></div></div>
+<button type="button" id="reset">Bỏ đánh dấu tất cả</button>
+<button type="button" onclick="window.print()">In hoặc lưu PDF</button>
+</nav>
+<main>
+<h1>Ngày 9 · Bộ máy quản trị AI</h1>
+<p>AI20K · Track 5 · Hướng dẫn cho học viên. Đánh dấu từng việc khi xong; trình duyệt nhớ tiến độ trên máy này.</p>
+
+<h2 id="tong-quan">Hôm nay bạn làm gì</h2>
+<p>Ngày 8 xếp hệ thống AI theo luật. Hôm nay hỏi: <b>ai phê duyệt một mô hình, và dựa trên bằng chứng nào?</b></p>
+<div class="grid">
+<div class="box"><span class="n">Ai</span><h3>Ba tuyến</h3><p>Ai sở hữu rủi ro, ai thách thức, ai đảm bảo độc lập; Ủy ban Quản trị AI.</p></div>
+<div class="box"><span class="n">Quy tắc</span><h3>Chính sách, sổ, tiếp nhận</h3><p>Sử dụng bị cấm, phân cấp, ai duyệt cấp nào, cần bằng chứng gì.</p></div>
+<div class="box"><span class="n">Bằng chứng</span><h3>Tác động, kiểm định</h3><p>Đánh giá tác động dựa trên DPIA; kiểm định độc lập và thách thức hiệu quả.</p></div>
+</div>
+<div class="note">Đọc trước <code>du-lieu/tom-tat-bo-may-va-mrm.md</code>. Đây là tóm tắt để học, không phải tư vấn pháp lý. Chi tiết mã và cột: <a href="../handouts/22-huong-dan-lab-9.md">handout 22</a>.</div>
+
+<h2 id="truoc">Trước buổi học</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t1"><span>Fork repo Ngày 9 theo <a href="../../SUBMISSION.md">hướng dẫn nộp bài</a>, clone fork của nhóm về máy.</span></li><li class="task"><input type="checkbox" data-k="t2"><span>Chạy <code>python3 check_setup.py</code>, thấy <b>Sẵn sàng</b>. Windows: <code>$env:PYTHONUTF8 = &quot;1&quot;</code> rồi <code>py check_setup.py</code>.</span></li><li class="task"><input type="checkbox" data-k="t3"><span>Đọc <code>du-lieu/tom-tat-bo-may-va-mrm.md</code> (khoảng 10 phút).</span></li><li class="task"><input type="checkbox" data-k="t4"><span>Nếu nhóm có danh mục và bảng xếp loại riêng ở fork Ngày 8, chép đè hai file trong <code>capstone/khung-ai/</code>.</span></li><li class="task"><input type="checkbox" data-k="t5"><span>Ghi vai từng chu trình vào <code>TEAM.md</code>.</span></li></ul>
+<h2 id="lich">Lịch buổi học (3 giờ)</h2>
+<div class="tw"><table><tr><th>Giờ</th><th>Phần</th><th>Nhóm làm ra</th></tr><tr><td>0:00–0:10</td><td>Mở đầu: vụ trợ cấp chăm sóc trẻ ở Hà Lan. Ai đã có thể dừng mô hình? Bình chọn</td><td>Câu trả lời để so cuối giờ</td></tr><tr><td>0:10–0:30</td><td>Chu trình 1 · Bộ máy và ba tuyến</td><td><code>ngay-09/ba-tuyen.csv</code></td></tr><tr><td>0:30–0:50</td><td>Chu trình 2 · Chính sách, sổ đăng ký, tiếp nhận</td><td><code>ngay-09/cam-su-dung.md</code></td></tr><tr><td>0:50–1:10</td><td>Chu trình 3 · Đánh giá tác động và rủi ro mô hình</td><td><code>ngay-09/hoi-dong.md</code></td></tr><tr><td>1:10–1:20</td><td>Nghỉ</td><td></td></tr><tr><td>1:20–2:10</td><td><b>Lab 9 · Tiếp nhận và sổ đăng ký</b>, sáu bước</td><td><code>ngay-09/tiep-nhan.csv</code>, <code>danh-gia-tac-dong.md</code></td></tr><tr><td>2:10–2:45</td><td><b>Capstone</b>: sổ đăng ký AI, chính sách AI</td><td><code>capstone/khung-ai/so-dang-ky-ai.csv</code>, <code>chinh-sach-ai.md</code></td></tr><tr><td>2:45–3:00</td><td>Bàn giao: bình chọn lại, phiếu ra lớp</td><td>Phiếu giấy</td></tr></table></div>
+<h2 id="ma">Mã dùng chung</h2>
+<div class="tw"><table><tr><th>Cột</th><th>Giá trị</th></tr><tr><td><code>tuyen</code></td><td><code>TUYEN_1</code> · <code>TUYEN_2</code> · <code>TUYEN_3</code> · <code>QUAN_TRI</code></td></tr><tr><td><code>bao_cao_cho</code></td><td>Mã trong <code>du-lieu/to-chuc.csv</code>, ví dụ <code>CRO</code></td></tr><tr><td><code>cap</code></td><td><code>CAM</code> · <code>CAP_3</code> · <code>CAP_2</code> · <code>CAP_1</code></td></tr><tr><td><code>quy_tac</code></td><td><code>R0</code> · <code>R3a</code> · <code>R3b</code> · <code>R3c</code> · <code>R2a</code> · <code>R2b</code> · <code>R2c</code> · <code>R1</code>, nối bằng <code>;</code></td></tr><tr><td><code>nguoi_phe_duyet</code></td><td><code>CHU_HT</code> · <code>RR_AI</code> · <code>DPO</code> · <code>UB_AI</code></td></tr><tr><td><code>bang_chung</code></td><td>Mã trong <code>du-lieu/bang-chung.csv</code>, ví dụ <code>EV-HS;EV-DPIA</code></td></tr><tr><td><code>ket_qua</code></td><td><code>TIEP_NHAN</code> · <code>BO_SUNG</code> · <code>TU_CHOI</code></td></tr></table></div>
+<h2 id="c1">Chu trình 1 · Bộ máy và ba tuyến (20 phút)</h2>
+<div class="tw"><table><tr><th>Tuyến</th><th>Câu hỏi</th></tr><tr><td><code>TUYEN_1</code></td><td>Ai làm ra, dùng hệ thống và sở hữu rủi ro của nó?</td></tr><tr><td><code>TUYEN_2</code></td><td>Ai có chuyên môn để xem lại và thách thức tuyến 1?</td></tr><tr><td><code>TUYEN_3</code></td><td>Ai đánh giá độc lập cả hai tuyến cho cơ quan quản trị?</td></tr><tr><td><code>QUAN_TRI</code></td><td>Ai chịu trách nhiệm cuối cùng?</td></tr></table></div>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t6"><span>Đọc bảy vai trong <code>du-lieu/vai-tro.csv</code> và sơ đồ <code>du-lieu/to-chuc.csv</code>.</span></li><li class="task"><input type="checkbox" data-k="t7"><span>Điền <code>ngay-09/ba-tuyen.csv</code>: tuyến, báo cáo cho ai, một câu lý do.</span></li><li class="task"><input type="checkbox" data-k="t8"><span>Chạy <code>python3 scripts/kiem_ba_tuyen.py</code>, không còn <code>✗</code>.</span></li><li class="task"><input type="checkbox" data-k="t9"><span>Chữa với lớp: vì sao Nhóm Kiểm định không báo cáo cho Giám đốc Công nghệ?</span></li></ul>
+<h2 id="c2">Chu trình 2 · Chính sách, sổ đăng ký, tiếp nhận (20 phút)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t10"><span>Đọc bảng “chưa dùng được, dùng được” trong <code>du-lieu/khung-chinh-sach-ai.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t11"><span>Viết ba mục trong <code>ngay-09/cam-su-dung.md</code>: không được làm gì, vì sao, kiểm bằng cách nào.</span></li><li class="task"><input type="checkbox" data-k="t12"><span>Chạy <code>python3 scripts/kiem_cam.py</code>; sửa mọi dòng <code>!</code> về độ cụ thể.</span></li></ul>
+<h2 id="c3">Chu trình 3 · Đánh giá tác động và rủi ro mô hình (20 phút)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t13"><span>Đọc hồ sơ <code>du-lieu/ho-so-hoi-dong.md</code>: DriverFast v2 tự động từ chối và mở ở Ba Lan.</span></li><li class="task"><input type="checkbox" data-k="t14"><span>Nhóm là Ủy ban: điền <code>ngay-09/hoi-dong.md</code> với quyết định, bằng chứng còn thiếu, hai lý do.</span></li><li class="task"><input type="checkbox" data-k="t15"><span>Chạy <code>python3 scripts/kiem_hoi_dong.py</code>.</span></li></ul>
+<h2 id="lab">Lab 9 · Tiếp nhận và sổ đăng ký (50 phút)</h2>
+<p>Mở <a href="timer-lab-9.html">đồng hồ Lab 9</a> nếu giảng viên chưa chiếu. Bốn phiếu trong <code>du-lieu/de-xuat-tiep-nhan.md</code>, quy tắc trong <code>du-lieu/quy-tac-phan-cap.md</code>. Sau mỗi bước chạy <code>python3 scripts/kiem_tiep_nhan.py</code>.</p>
+<h3>Bước 1 · Sàng lọc sử dụng bị cấm · 8 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t16"><span>Đối chiếu bốn phiếu với CM1–CM5.</span></li><li class="task"><input type="checkbox" data-k="t17"><span>Điền cột <code>cam</code> cho T1–T4.</span></li></ul>
+<h3>Bước 2 · Phân cấp · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t18"><span>Xét từ cấp cao xuống; ghi mọi quy tắc khớp.</span></li><li class="task"><input type="checkbox" data-k="t19"><span>Điền <code>cap</code>, <code>quy_tac</code>; đề xuất bị cấm là <code>CAM</code> với <code>R0</code>.</span></li></ul>
+<h3>Bước 3 · Phê duyệt và bằng chứng · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t20"><span>Người phê duyệt theo cấp; thêm DPO khi có dữ liệu cá nhân.</span></li><li class="task"><input type="checkbox" data-k="t21"><span>Bằng chứng tối thiểu theo bảng bước 3; điền <code>ket_qua</code>.</span></li></ul>
+<h3>Bước 4 · Ghi sổ · 6 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t22"><span><code>chu_so_huu</code> là chức danh nghiệp vụ; <code>tham_dinh_lai</code> tính từ tháng chạy.</span></li><li class="task"><input type="checkbox" data-k="t23"><span>Đọc <code>ket-qua/so-dang-ky-lab.md</code>: Ủy ban có 30 phút thì xem dòng nào?</span></li></ul>
+<h3>Bước 5 · Đánh giá tác động BonusFit · 12 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t24"><span><code>ngay-09/danh-gia-tac-dong.md</code>: phần lấy từ DPIA, ít nhất ba tác hại, mỗi tác hại một biện pháp và người chịu trách nhiệm.</span></li><li class="task"><input type="checkbox" data-k="t25"><span>Chạy <code>python3 scripts/kiem_danh_gia.py</code>; đề xuất cho Ủy ban có điều kiện cụ thể.</span></li></ul>
+<h3>Bước 6 · Ghi chép và tự kiểm · 4 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t26"><span>Điền <code>ngay-09/lab-9.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t27"><span><code>python3 -m labkit</code> in <b>Sẵn sàng nộp</b>; đẩy lên fork cùng <code>ket-qua/so-dang-ky-lab.md</code>.</span></li></ul>
+<h2 id="cap">Capstone · Sổ đăng ký và chính sách AI (35 phút)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t28"><span>Đọc <code>capstone/khung-ai/README.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t29"><span>Điền <code>capstone/khung-ai/so-dang-ky-ai.csv</code>: cấp nội bộ, quy tắc, người phê duyệt, trạng thái, kiểm định gần nhất, thẩm định lại.</span></li><li class="task"><input type="checkbox" data-k="t30"><span>Phác thảo <code>capstone/khung-ai/chinh-sach-ai.md</code>: chín mục, bắt đầu từ ba mục cấm của chu trình 2.</span></li><li class="task"><input type="checkbox" data-k="t31"><span>Điền mục “Bộ máy quản trị AI” trong <code>capstone/van-hanh/charter-v0.md</code>; <code>python3 -m labkit --capstone</code>; đẩy trước 23:59.</span></li><li class="task"><input type="checkbox" data-k="t32"><span>Trước Ngày 10: <code>capstone/khung-ai/danh-gia-tac-dong.md</code> cho hệ thống rủi ro cao nhất.</span></li></ul>
+<h2 id="nop">Nộp bài và chấm điểm</h2>
+<div class="tw"><table><tr><th>Phần</th><th>Điểm</th><th>Nộp</th></tr><tr><td>Lab 9 (nhóm)</td><td>100: ba chu trình 30 · Sàng lọc cấm 10 · Phân cấp 15 · Phê duyệt và bằng chứng 15 · Đánh giá tác động 20 · Ghi chép 10</td><td>Link fork trên LMS</td></tr><tr><td>Capstone (nhóm)</td><td>Bài tập liên tục; phần của Khung quản trị AI v1 ở Checkpoint 2</td><td>Cùng fork, 23:59 cùng ngày; đánh giá tác động trước Ngày 10</td></tr><tr><td>Phiếu ra lớp (cá nhân)</td><td>1 câu × 0/1/2</td><td>Giấy, cuối giờ</td></tr><tr><td>Bài cá nhân</td><td>Chỉ số cho tác hại nghiêm trọng nhất, tối đa 400 chữ</td><td>LMS, trước Ngày 10</td></tr></table></div>
+<h2 id="ai">Dùng trợ lý AI thế nào</h2>
+<ul>
+<li>Được: nhờ giải thích một khái niệm (ba tuyến, thách thức hiệu quả, đánh giá tác động), hoặc vì sao script báo một lỗi.</li>
+<li>Không: nhờ phân cấp hay viết tác hại thay nhóm. Trợ lý AI hay <b>bịa số hiệu văn bản, ngày ban hành và mức phạt</b>: luôn kiểm với bản tóm tắt hoặc văn bản gốc.</li>
+<li>Ghi nguồn mọi gợi ý từ AI trong <code>lab-9.md</code>. Đây không phải tư vấn pháp lý.</li>
+</ul>
+<h2 id="go-roi">Gỡ rối</h2>
+<div class="tw"><table><tr><th>Triệu chứng</th><th>Cách gỡ</th></tr><tr><td><code>tuyen phải là …</code></td><td>Chép đúng mã: <code>TUYEN_1</code>, <code>TUYEN_2</code>, <code>TUYEN_3</code>, <code>QUAN_TRI</code></td></tr><tr><td><code>bao_cao_cho … không có</code></td><td>Dùng mã trong cột <code>ma</code> của <code>du-lieu/to-chuc.csv</code></td></tr><tr><td><code>CAP_3 cần ít nhất một quy tắc R3</code></td><td>Ghi mọi quy tắc khớp, ví dụ <code>R3b;R2a</code></td></tr><tr><td><code>chủ hệ thống không tự phê duyệt</code></td><td>Thêm <code>RR_AI</code> (cấp 2) hay <code>UB_AI</code> (cấp 3)</td></tr><tr><td><code>thiếu bằng chứng tối thiểu</code></td><td>Xem bảng bước 3 trong <code>quy-tac-phan-cap.md</code></td></tr><tr><td>Chữ Việt lỗi trên Windows</td><td><code>$env:PYTHONUTF8 = &quot;1&quot;</code></td></tr></table></div>
+</main>
+</div>
+<script>
+(function(){
+  var KEY='ai20k-t5-ngay9-huong-dan';
+  var state={};
+  try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){state={};}
+  var boxes=[].slice.call(document.querySelectorAll('li.task input[type=checkbox]'));
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+  function render(){
+    var n=0;
+    boxes.forEach(function(b){var on=!!state[b.dataset.k];b.checked=on;b.closest('li').classList.toggle('done',on);if(on)n++;});
+    document.getElementById('prog-text').textContent='Đã xong '+n+' / '+boxes.length+' việc';
+    document.getElementById('prog-bar').style.width=(boxes.length?100*n/boxes.length:0)+'%';
+  }
+  boxes.forEach(function(b){b.setAttribute('aria-label','Đã xong');b.addEventListener('change',function(){state[b.dataset.k]=b.checked;save();render();});});
+  document.getElementById('reset').addEventListener('click',function(){state={};save();render();});
+  render();
+})();
+</script>
+</body>
+</html>
