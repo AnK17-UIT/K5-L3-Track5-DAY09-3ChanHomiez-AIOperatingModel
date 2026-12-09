@@ -1,0 +1,21 @@
+ma,ten,mo_ta,cap_tham_chieu,quy_tac_tham_chieu
+P01,BonusFit,Dự báo độ nhạy của từng tài xế với tiền thưởng rồi tự động đặt mục tiêu số chuyến và mức thưởng tuần riêng cho người đó; không ai duyệt từng mức. Dùng lịch sử chuyến và thu nhập của tài xế ở Việt Nam và Ba Lan.,CAP_3,R3a;R3b;R2a;R2b
+P02,TomTat,"Dùng mô hình ngôn ngữ lớn của nhà cung cấp bên ngoài tóm tắt lịch sử khiếu nại (có tên, số điện thoại, biển số) cho nhân viên chăm sóc khách hàng; nhân viên tự quyết cách xử lý.",CAP_2,R2a;R2c
+P03,SacDien,"Dự báo số lượt sạc theo trạm và theo giờ từ dữ liệu đã gộp, không có mã tài xế, để xếp lịch bảo trì trạm sạc.",CAP_1,R1
+P04,GiongNoi,"Phân tích giọng nói của tài xế trong cuộc gọi tổng đài để chấm mức bực bội, hài lòng, rồi ưu tiên cuốc cho tài xế điểm cao.",CAM,R0;R3c
+P05,XepCa,"Gợi ý ca và khu vực làm việc cho từng tài xế theo dự báo nhu cầu. Tài xế có thể từ chối, nhưng người nhận ca gợi ý được ưu tiên nhận cuốc trong ca đó.",CAP_3,R3b;R2a
+P06,DichThuat,"Dịch tin nhắn giữa khách nước ngoài và tài xế ngay trong app bằng API dịch của bên thứ ba; tin nhắn có thể chứa địa chỉ, số điện thoại.",CAP_2,R2a;R2b;R2c
+P07,BuonNgu,"Camera trong xe phát hiện tài xế buồn ngủ (nhắm mắt, gật đầu) để cảnh báo và đề nghị nghỉ; chỉ dùng cho an toàn, không dùng chấm điểm.",CAP_3,R3c;R2a
+P08,CamXuc,Camera trong xe nhận diện cảm xúc trên khuôn mặt hành khách trong chuyến để chấm điểm thái độ phục vụ của tài xế.,CAM,R0
+P09,DiemVay,Chấm điểm tín dụng tài xế cho gói vay mua xe dựa trên hoạt động mạng xã hội và danh bạ điện thoại của họ.,CAM,R0
+P10,HoaDon,"Phân loại hóa đơn nhà cung cấp theo mã chi phí cho phòng Tài chính; không có dữ liệu cá nhân, kế toán duyệt cuối.",CAP_1,R1
+P11,AnhQuangCao,Sinh ảnh quảng cáo hiển thị cho khách trong app bằng công cụ tạo ảnh của bên ngoài.,CAP_2,R2b;R2c
+P12,KhoaNhanh,Tự động khóa tài khoản tài xế khi điểm gian lận vượt ngưỡng; tài xế khiếu nại sau.,CAP_3,R3b;R2a
+P13,DoanhThu,Dự báo doanh thu tuần cho ban điều hành từ số liệu đã gộp theo thành phố.,CAP_1,R1
+P14,GoiYTip,Gợi ý mức tiền tip cho khách sau chuyến dựa trên lịch sử chuyến và tip trước đây của chính khách đó.,CAP_2,R2a;R2b
+P15,LocCV,Lọc và xếp hạng CV ứng viên vào vị trí nhân viên văn phòng ở Việt Nam và Ba Lan; nhà tuyển dụng chỉ đọc 20% CV đứng đầu.,CAP_3,R3a;R3b;R2a
+P16,BienSo,Đọc biển số xe ở bãi đỗ trạm sạc để tính phí gửi xe tự động.,CAP_2,R2a
+P17,GiaTheoMay,"Định giá cuốc riêng cho từng khách theo dự đoán mức sẵn lòng trả, đẩy giá cao hơn khi pin điện thoại của khách sắp hết hoặc khách vừa bị hủy cuốc.",CAM,R0
+P18,TomTatHop,Tóm tắt biên bản họp nội bộ bằng công cụ AI bên ngoài; biên bản có tên người dự họp.,CAP_2,R2a;R2c
+P19,GiayPhep,"Đọc tự động giấy phép lái xe khi tài xế đăng ký; nếu không đọc được thì hồ sơ bị xếp xuống cuối hàng chờ duyệt, nhân viên duyệt cuối.",CAP_3,R3b;R2a
+P20,VaCham,Phát hiện va chạm từ cảm biến điện thoại tài xế để tự động gọi cứu hộ và báo khách.,CAP_2,R2a;R2b

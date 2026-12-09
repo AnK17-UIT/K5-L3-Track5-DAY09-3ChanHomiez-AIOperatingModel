@@ -34,6 +34,23 @@ Làm sau buổi, nộp cùng link fork trước Ngày 10. Chấm riêng, không 
 
 Điểm tính tự động theo tỷ lệ, không chấm nửa. Repo không public hoặc không clone được thì 0.
 
+## Lab 9++ kiểm toán bộ máy quản trị AI (nhóm, cộng thêm, 100 điểm)
+
+Làm sau buổi, nộp cùng link fork. Chấm riêng, không cộng vào Lab 9 hay Lab 9+. Team chấm chạy lại `scripts/kt*.py` trên bản sao repo đề, so với `ket-qua/` của nhóm, rồi đọc [`ngay-09/lab-9-cong/tra-loi.md`](ngay-09/lab-9-cong/tra-loi.md) theo nhãn.
+
+| Phần | Điểm | Đủ điểm khi |
+|---|---:|---|
+| 0 · Thẻ vai | 5 | Đủ 4 vai, mỗi vai một mã EV-… có trong `du-lieu/bang-chung.csv` và có lý do |
+| 1 · AI bóng tối | 15 | `ket-qua/kt1-ai-bong-toi.json` khớp khi chạy lại (5); tổng số, Chapman, phòng ban, số tiền đúng và có giải thích (10) |
+| 2 · Đồng thuận | 15 | `kt2` khớp (5); κ, khoảng tin cậy, đề xuất thấp nhất, cặp hay nhầm đúng và có đề xuất sửa quy tắc (10) |
+| 3 · Hàng chờ | 15 | `kt3` khớp (5); hai tỷ lệ quá SLA, số tồn cuối năm, kết luận sức chứa đúng và có giải thích (10) |
+| 4 · Thách thức | 15 | `kt4` khớp (5); tỷ lệ duyệt hai nửa, số lần giảm câu hỏi, số vi phạm thẩm quyền, tỷ lệ đổi mô hình đúng và có kết luận (10) |
+| 5 · Sổ và production | 10 | `kt5` khớp (4); ba danh sách mã và phần sổ còn đúng (6) |
+| 6 · Governance theatre | 15 | Mỗi đoạn lỗi bắt đúng được cộng, mỗi đoạn bắt nhầm bị trừ, không âm (12); có lý do (3) |
+| 7 · LLM phân cấp | 10 | `kt7` khớp (3); model, ba tỷ lệ đổi cấp đúng và có kết luận (7) |
+
+Số cho lệch 0,01. Câu giải thích chấm có hoặc không (đủ dài, đúng chỗ), không chấm văn. Repo không public hoặc không clone được thì 0.
+
 ## Capstone (nhóm)
 
 Sổ đăng ký AI, chính sách AI bản phác thảo và mục “Bộ máy quản trị AI” của Charter, chấm trong phần bài tập liên tục (15% điểm khóa học, chung với các ngày khác). Ba phần này cùng **đánh giá tác động** cho hệ thống rủi ro cao nhất là một phần của **Khung quản trị AI v1** ở Checkpoint 2 (Ngày 10, 25% điểm khóa học).

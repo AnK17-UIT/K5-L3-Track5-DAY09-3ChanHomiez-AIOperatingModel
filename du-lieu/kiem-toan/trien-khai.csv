@@ -1,0 +1,17 @@
+ma,he_thong,thang,phien_ban,muc_dich
+A01,Ước tính thời gian đến (ETA),2025-03,eta-v4,Báo khách số phút xe tới
+A03,Gợi ý điểm đến,2024-10,dest-v2,Gợi ý điểm đến khi khách mở app
+A05,Phát hiện cuốc xe gian lận,2026-01,fraud-v7,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận"
+A05,Phát hiện cuốc xe gian lận,2026-06,fraud-v8,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận"
+A05,Phát hiện cuốc xe gian lận,2026-10,fraud-v9,"Chấm điểm bất thường, tự động khóa tài khoản tài xế"
+A06,Chatbot hỗ trợ khách,2025-06,loigiai-2025-05,Trả lời câu hỏi thường gặp
+A06,Chatbot hỗ trợ khách,2026-09,loigiai-2026-09,Trả lời câu hỏi thường gặp
+A08,Điểm an toàn lái xe (SafeScore),2025-08,safe-v3,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật"
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),2026-04,df-v2,Đề xuất duyệt hay từ chối hồ sơ ứng tuyển
+A11,Xác thực khuôn mặt tài xế (FaceCheck),2026-02,matnhan-3.1,Đối chiếu khuôn mặt trước ca làm
+A11,Xác thực khuôn mặt tài xế (FaceCheck),2026-08,matnhan-3.4,Đối chiếu khuôn mặt trước ca làm
+A12,Định giá động theo khu vực,2026-05,gia-v1,Điều chỉnh giá theo cung cầu từng khu vực
+A13,Xếp ca tự động,2025-10,xepca-v1,Gợi ý ca và khu vực cho tài xế
+A13,Xếp ca tự động,2026-07,xepca-v1,Gợi ý ca và ưu tiên cuốc cho tài xế nhận ca gợi ý
+A14,Chấm điểm khiếu nại tài xế,2026-08,kn-v1,Chấm mức nghiêm trọng khiếu nại để quyết định tạm khóa tài xế
+A15,Tóm tắt cuộc gọi tổng đài,2026-09,ghiam-ai-2026,Tóm tắt cuộc gọi khách hàng bằng GhiAm AI

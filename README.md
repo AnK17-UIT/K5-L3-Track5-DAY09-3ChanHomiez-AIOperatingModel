@@ -72,6 +72,8 @@ flowchart LR
 
 **Sau buổi, trước Ngày 10 (nhóm, ~90 phút, cộng thêm):** Lab 9+ governance-as-code biến quy tắc phân cấp thành cổng kiểm tự động cho `tiep-nhan.csv`. Làm theo [`gac/README.md`](gac/README.md); nếu chưa quen dòng lệnh, đọc [handout 24](docs/handouts/24-huong-dan-gac-cho-nguoi-khong-lap-trinh.md).
 
+**Sau buổi, cộng thêm (nhóm, ~115 phút):** Lab 9++ kiểm toán bộ máy quản trị AI. Nhóm đóng vai kiểm toán nội bộ cuối năm 2026: dò AI bóng tối, đo độ đồng thuận khi phân cấp, mô phỏng hàng chờ Ủy ban, tìm dấu hiệu "đóng dấu", đối chiếu sổ với production, bắt lỗi một báo cáo thường niên đẹp quá mức, và thử giao việc phân cấp cho LLM bằng phản hồi thật của Claude. Làm theo [`ngay-09/lab-9-cong/README.md`](ngay-09/lab-9-cong/README.md), ghi vào [`tra-loi.md`](ngay-09/lab-9-cong/tra-loi.md).
+
 ## Lab 9 · Tiếp nhận và sổ đăng ký (50 phút)
 
 Bốn phiếu trong [`du-lieu/de-xuat-tiep-nhan.md`](du-lieu/de-xuat-tiep-nhan.md), quy tắc trong [`du-lieu/quy-tac-phan-cap.md`](du-lieu/quy-tac-phan-cap.md). Chạy `python3 scripts/kiem_tiep_nhan.py` sau mỗi bước; script ghi `ket-qua/so-dang-ky-lab.md`.
@@ -102,6 +104,7 @@ Xem thêm [quy định khi làm bài](RULES.md).
 
 - **Lab 9 (nhóm, 100 điểm):** ba chu trình 30 · Sàng lọc cấm 10 · Phân cấp 15 · Phê duyệt và bằng chứng 15 · Đánh giá tác động 20 · Ghi chép 10.
 - **Lab 9+ governance-as-code (nhóm, cộng thêm, 100 điểm):** policy 50 · test 25 · cổng 15 · gói bằng chứng 10. Hướng dẫn: [`gac/README.md`](gac/README.md).
+- **Lab 9++ kiểm toán (nhóm, cộng thêm, 100 điểm):** thẻ vai 5 · AI bóng tối 15 · đồng thuận 15 · hàng chờ 15 · thách thức 15 · sổ và production 10 · governance theatre 15 · LLM phân cấp 10. Hướng dẫn: [`ngay-09/lab-9-cong/README.md`](ngay-09/lab-9-cong/README.md).
 - **Capstone (nhóm):** sổ đăng ký AI, chính sách AI và mục Ngày 9 của Charter; đánh giá tác động cho hệ thống rủi ro cao nhất nộp ở Checkpoint 2 (Ngày 10).
 - **Phiếu ra lớp (cá nhân, trên giấy):** một câu, 0/1/2.
 - **Sau buổi (cá nhân, LMS):** [handout 23](docs/handouts/23-phieu-ra-lop-va-bai-ve-nha.md).

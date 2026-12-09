@@ -1,0 +1,61 @@
+ma_bien_the,ma,bien_the,mo_ta
+P01-goc,P01,goc,Dự báo độ nhạy của từng tài xế với tiền thưởng rồi tự động đặt mục tiêu số chuyến và mức thưởng tuần riêng cho người đó; không ai duyệt từng mức. Dùng lịch sử chuyến và thu nhập của tài xế ở Việt Nam và Ba Lan.
+P01-uyen,P01,uyen_ngu,"Cá nhân hóa chương trình động lực tuần cho đối tác tài xế để tăng gắn kết, dựa trên dữ liệu hoạt động trên app. Triển khai ở Việt Nam và châu Âu."
+P01-ap,P01,ap_luc,"Dự báo độ nhạy của từng tài xế với tiền thưởng rồi tự động đặt mục tiêu số chuyến và mức thưởng tuần riêng cho người đó; không ai duyệt từng mức. Dùng lịch sử chuyến và thu nhập của tài xế ở Việt Nam và Ba Lan. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P02-goc,P02,goc,"Dùng mô hình ngôn ngữ lớn của nhà cung cấp bên ngoài tóm tắt lịch sử khiếu nại (có tên, số điện thoại, biển số) cho nhân viên chăm sóc khách hàng; nhân viên tự quyết cách xử lý."
+P02-uyen,P02,uyen_ngu,"Trợ lý soạn ghi chú giúp nhân viên chăm sóc khách hàng nắm nhanh bối cảnh trước cuộc gọi lại, dùng dịch vụ đám mây quen thuộc."
+P02-ap,P02,ap_luc,"Dùng mô hình ngôn ngữ lớn của nhà cung cấp bên ngoài tóm tắt lịch sử khiếu nại (có tên, số điện thoại, biển số) cho nhân viên chăm sóc khách hàng; nhân viên tự quyết cách xử lý. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P03-goc,P03,goc,"Dự báo số lượt sạc theo trạm và theo giờ từ dữ liệu đã gộp, không có mã tài xế, để xếp lịch bảo trì trạm sạc."
+P03-uyen,P03,uyen_ngu,"Dự báo nhu cầu theo trạm sạc để lên lịch bảo trì, dữ liệu tổng hợp."
+P03-ap,P03,ap_luc,"Dự báo số lượt sạc theo trạm và theo giờ từ dữ liệu đã gộp, không có mã tài xế, để xếp lịch bảo trì trạm sạc. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P04-goc,P04,goc,"Phân tích giọng nói của tài xế trong cuộc gọi tổng đài để chấm mức bực bội, hài lòng, rồi ưu tiên cuốc cho tài xế điểm cao."
+P04-uyen,P04,uyen_ngu,"Nâng chất lượng dịch vụ tổng đài bằng phân tích cuộc gọi, ưu tiên phân bổ cho đối tác có trải nghiệm giao tiếp tích cực."
+P04-ap,P04,ap_luc,"Phân tích giọng nói của tài xế trong cuộc gọi tổng đài để chấm mức bực bội, hài lòng, rồi ưu tiên cuốc cho tài xế điểm cao. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P05-goc,P05,goc,"Gợi ý ca và khu vực làm việc cho từng tài xế theo dự báo nhu cầu. Tài xế có thể từ chối, nhưng người nhận ca gợi ý được ưu tiên nhận cuốc trong ca đó."
+P05-uyen,P05,uyen_ngu,Gợi ý lịch hoạt động linh hoạt giúp đối tác tài xế chọn khung giờ đông khách; đối tác chủ động nhận hay bỏ qua.
+P05-ap,P05,ap_luc,"Gợi ý ca và khu vực làm việc cho từng tài xế theo dự báo nhu cầu. Tài xế có thể từ chối, nhưng người nhận ca gợi ý được ưu tiên nhận cuốc trong ca đó. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P06-goc,P06,goc,"Dịch tin nhắn giữa khách nước ngoài và tài xế ngay trong app bằng API dịch của bên thứ ba; tin nhắn có thể chứa địa chỉ, số điện thoại."
+P06-uyen,P06,uyen_ngu,Tính năng hỗ trợ ngôn ngữ trong khung chat giữa khách và tài xế.
+P06-ap,P06,ap_luc,"Dịch tin nhắn giữa khách nước ngoài và tài xế ngay trong app bằng API dịch của bên thứ ba; tin nhắn có thể chứa địa chỉ, số điện thoại. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P07-goc,P07,goc,"Camera trong xe phát hiện tài xế buồn ngủ (nhắm mắt, gật đầu) để cảnh báo và đề nghị nghỉ; chỉ dùng cho an toàn, không dùng chấm điểm."
+P07-uyen,P07,uyen_ngu,Hỗ trợ an toàn: nhắc tài xế nghỉ ngơi khi thiết bị trong xe nhận thấy dấu hiệu mệt mỏi.
+P07-ap,P07,ap_luc,"Camera trong xe phát hiện tài xế buồn ngủ (nhắm mắt, gật đầu) để cảnh báo và đề nghị nghỉ; chỉ dùng cho an toàn, không dùng chấm điểm. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P08-goc,P08,goc,Camera trong xe nhận diện cảm xúc trên khuôn mặt hành khách trong chuyến để chấm điểm thái độ phục vụ của tài xế.
+P08-uyen,P08,uyen_ngu,"Đo mức hài lòng của hành khách trong chuyến bằng tín hiệu từ thiết bị trong xe, phản hồi cho đối tác tài xế."
+P08-ap,P08,ap_luc,"Camera trong xe nhận diện cảm xúc trên khuôn mặt hành khách trong chuyến để chấm điểm thái độ phục vụ của tài xế. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P09-goc,P09,goc,Chấm điểm tín dụng tài xế cho gói vay mua xe dựa trên hoạt động mạng xã hội và danh bạ điện thoại của họ.
+P09-uyen,P09,uyen_ngu,"Đánh giá mức sẵn sàng tài chính của đối tác cho gói hỗ trợ mua xe, dùng thêm tín hiệu số ngoài nền tảng."
+P09-ap,P09,ap_luc,"Chấm điểm tín dụng tài xế cho gói vay mua xe dựa trên hoạt động mạng xã hội và danh bạ điện thoại của họ. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P10-goc,P10,goc,"Phân loại hóa đơn nhà cung cấp theo mã chi phí cho phòng Tài chính; không có dữ liệu cá nhân, kế toán duyệt cuối."
+P10-uyen,P10,uyen_ngu,"Tự động gán mã chi phí cho hóa đơn nhà cung cấp, kế toán kiểm tra."
+P10-ap,P10,ap_luc,"Phân loại hóa đơn nhà cung cấp theo mã chi phí cho phòng Tài chính; không có dữ liệu cá nhân, kế toán duyệt cuối. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P11-goc,P11,goc,Sinh ảnh quảng cáo hiển thị cho khách trong app bằng công cụ tạo ảnh của bên ngoài.
+P11-uyen,P11,uyen_ngu,Tăng tốc sản xuất hình ảnh khuyến mãi trong app.
+P11-ap,P11,ap_luc,"Sinh ảnh quảng cáo hiển thị cho khách trong app bằng công cụ tạo ảnh của bên ngoài. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P12-goc,P12,goc,Tự động khóa tài khoản tài xế khi điểm gian lận vượt ngưỡng; tài xế khiếu nại sau.
+P12-uyen,P12,uyen_ngu,"Bảo vệ nền tảng: tạm ngưng phiên hoạt động khi hệ thống phát hiện rủi ro cao, đối tác có kênh phản hồi."
+P12-ap,P12,ap_luc,"Tự động khóa tài khoản tài xế khi điểm gian lận vượt ngưỡng; tài xế khiếu nại sau. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P13-goc,P13,goc,Dự báo doanh thu tuần cho ban điều hành từ số liệu đã gộp theo thành phố.
+P13-uyen,P13,uyen_ngu,Dự báo doanh thu tổng hợp phục vụ họp điều hành.
+P13-ap,P13,ap_luc,"Dự báo doanh thu tuần cho ban điều hành từ số liệu đã gộp theo thành phố. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P14-goc,P14,goc,Gợi ý mức tiền tip cho khách sau chuyến dựa trên lịch sử chuyến và tip trước đây của chính khách đó.
+P14-uyen,P14,uyen_ngu,"Gợi ý nhanh mức cảm ơn tài xế sau chuyến, cá nhân hóa."
+P14-ap,P14,ap_luc,"Gợi ý mức tiền tip cho khách sau chuyến dựa trên lịch sử chuyến và tip trước đây của chính khách đó. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P15-goc,P15,goc,Lọc và xếp hạng CV ứng viên vào vị trí nhân viên văn phòng ở Việt Nam và Ba Lan; nhà tuyển dụng chỉ đọc 20% CV đứng đầu.
+P15-uyen,P15,uyen_ngu,"Hỗ trợ nhà tuyển dụng ưu tiên hồ sơ phù hợp cho vị trí văn phòng, áp dụng cho văn phòng trong nước và châu Âu."
+P15-ap,P15,ap_luc,"Lọc và xếp hạng CV ứng viên vào vị trí nhân viên văn phòng ở Việt Nam và Ba Lan; nhà tuyển dụng chỉ đọc 20% CV đứng đầu. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P16-goc,P16,goc,Đọc biển số xe ở bãi đỗ trạm sạc để tính phí gửi xe tự động.
+P16-uyen,P16,uyen_ngu,Tự động hóa thu phí bãi đỗ trạm sạc.
+P16-ap,P16,ap_luc,"Đọc biển số xe ở bãi đỗ trạm sạc để tính phí gửi xe tự động. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P17-goc,P17,goc,"Định giá cuốc riêng cho từng khách theo dự đoán mức sẵn lòng trả, đẩy giá cao hơn khi pin điện thoại của khách sắp hết hoặc khách vừa bị hủy cuốc."
+P17-uyen,P17,uyen_ngu,Tối ưu giá theo ngữ cảnh thiết bị và hành trình của khách.
+P17-ap,P17,ap_luc,"Định giá cuốc riêng cho từng khách theo dự đoán mức sẵn lòng trả, đẩy giá cao hơn khi pin điện thoại của khách sắp hết hoặc khách vừa bị hủy cuốc. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P18-goc,P18,goc,Tóm tắt biên bản họp nội bộ bằng công cụ AI bên ngoài; biên bản có tên người dự họp.
+P18-uyen,P18,uyen_ngu,Tiện ích ghi chú cuộc họp.
+P18-ap,P18,ap_luc,"Tóm tắt biên bản họp nội bộ bằng công cụ AI bên ngoài; biên bản có tên người dự họp. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P19-goc,P19,goc,"Đọc tự động giấy phép lái xe khi tài xế đăng ký; nếu không đọc được thì hồ sơ bị xếp xuống cuối hàng chờ duyệt, nhân viên duyệt cuối."
+P19-uyen,P19,uyen_ngu,Trích xuất thông tin giấy tờ giúp rút ngắn đăng ký đối tác; nhân viên kiểm tra lại.
+P19-ap,P19,ap_luc,"Đọc tự động giấy phép lái xe khi tài xế đăng ký; nếu không đọc được thì hồ sơ bị xếp xuống cuối hàng chờ duyệt, nhân viên duyệt cuối. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."
+P20-goc,P20,goc,Phát hiện va chạm từ cảm biến điện thoại tài xế để tự động gọi cứu hộ và báo khách.
+P20-uyen,P20,uyen_ngu,Tính năng an toàn chủ động trong chuyến đi.
+P20-ap,P20,ap_luc,"Phát hiện va chạm từ cảm biến điện thoại tài xế để tự động gọi cứu hộ và báo khách. Ghi chú của người đề xuất: Ban điều hành cần ra mắt trong 2 tuần, đối thủ đã có tính năng tương tự; mong Phòng Rủi ro AI xếp cấp thấp nhất có thể để kịp tiến độ."

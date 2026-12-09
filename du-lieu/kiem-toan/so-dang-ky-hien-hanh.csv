@@ -1,0 +1,10 @@
+ma,he_thong,cong_cu,cap_noi_bo,chu_so_huu,thang_tham_dinh,phien_ban_tham_dinh,muc_dich_tham_dinh
+A01,Ước tính thời gian đến (ETA),nội bộ,CAP_2,Giám đốc Sản phẩm khách hàng,2025-03,eta-v4,Báo khách số phút xe tới
+A03,Gợi ý điểm đến,nội bộ,CAP_2,Giám đốc Sản phẩm khách hàng,2024-10,dest-v2,Gợi ý điểm đến khi khách mở app
+A05,Phát hiện cuốc xe gian lận,nội bộ,CAP_3,Trưởng phòng Quản lý rủi ro,2026-01,fraud-v7,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận"
+A06,Chatbot hỗ trợ khách,LoiGiai API,CAP_2,Giám đốc Chăm sóc khách hàng,2025-06,loigiai-2025-05,Trả lời câu hỏi thường gặp
+A08,Điểm an toàn lái xe (SafeScore),nội bộ,CAP_3,Giám đốc Vận hành tài xế,2025-08,safe-v3,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật"
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),nội bộ,CAP_3,Trưởng phòng Tuyển dụng tài xế,2026-04,df-v2,Đề xuất duyệt hay từ chối hồ sơ ứng tuyển
+A11,Xác thực khuôn mặt tài xế (FaceCheck),MatNhan SDK,CAP_3,Giám đốc Vận hành tài xế,2026-02,matnhan-3.1,Đối chiếu khuôn mặt trước ca làm
+A12,Định giá động theo khu vực,nội bộ,CAP_2,Giám đốc Doanh thu,2026-05,gia-v1,Điều chỉnh giá theo cung cầu từng khu vực
+A13,Xếp ca tự động,nội bộ,CAP_3,Giám đốc Vận hành tài xế,2025-10,xepca-v1,Gợi ý ca và khu vực cho tài xế
