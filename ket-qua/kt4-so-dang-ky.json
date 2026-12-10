@@ -1,0 +1,54 @@
+{
+ "thang_kiem_toan": "2026-12",
+ "so_he_thong_trong_so": 9,
+ "qua_han": [
+  "A03",
+  "A08",
+  "A13"
+ ],
+ "lech_ban": [
+  "A05",
+  "A06",
+  "A11"
+ ],
+ "doi_muc_dich": [
+  "A05",
+  "A13"
+ ],
+ "ngoai_so": [
+  {
+   "ma": "A14",
+   "he_thong": "Chấm điểm khiếu nại tài xế",
+   "muc_dich": "Chấm mức nghiêm trọng khiếu nại để quyết định tạm khóa tài xế"
+  },
+  {
+   "ma": "A15",
+   "he_thong": "Tóm tắt cuộc gọi tổng đài",
+   "muc_dich": "Tóm tắt cuộc gọi khách hàng bằng GhiAm AI"
+  }
+ ],
+ "so_he_thong_co_sai_lech": 6,
+ "so_con_dung_pct": 33.33,
+ "chi_tiet": {
+  "A03": [
+   "QUA_HAN (26 tháng)"
+  ],
+  "A05": [
+   "LECH_BAN (fraud-v7 → fraud-v9)",
+   "DOI_MUC_DICH («Chấm điểm bất thường, tự động khóa tài khoản tài xế»)"
+  ],
+  "A06": [
+   "LECH_BAN (loigiai-2025-05 → loigiai-2026-09)"
+  ],
+  "A08": [
+   "QUA_HAN (16 tháng)"
+  ],
+  "A11": [
+   "LECH_BAN (matnhan-3.1 → matnhan-3.4)"
+  ],
+  "A13": [
+   "QUA_HAN (14 tháng)",
+   "DOI_MUC_DICH («Gợi ý ca và ưu tiên cuốc cho tài xế nhận ca gợi ý»)"
+  ]
+ }
+}
