@@ -14,11 +14,11 @@ Nhóm: 3ChanHomiez
 
 ## 2 · Hàng chờ
 
-- Quá SLA khi một cửa (%): …
-- Quá SLA khi phân tầng (%): …
-- Hồ sơ còn tồn cuối năm khi một cửa: …
-- Sức chứa phiên Ủy ban tối thiểu để quá SLA dưới 10% (số, hoặc "không đạt"): …
-- Vì sao thêm sức chứa không cứu được mô hình một cửa: …
+- Quá SLA khi một cửa (%): 96.67
+- Quá SLA khi phân tầng (%): 0.00
+- Hồ sơ còn tồn cuối năm khi một cửa: 48
+- Sức chứa phiên Ủy ban tối thiểu để quá SLA dưới 10% (số, hoặc "không đạt"): không đạt
+- Vì sao thêm sức chứa không cứu được mô hình một cửa: Ủy ban họp 30 ngày một lần, trong khi SLA của CAP_1 (7 ngày), CAM (14 ngày) và CAP_2 (21 ngày) đều ngắn hơn chu kỳ họp; 102/120 hồ sơ thuộc ba cấp này, nên hồ sơ nộp ngay sau một phiên chắc chắn trễ dù mỗi phiên xử lý bao nhiêu hồ sơ. Tăng sức chứa lên 14 hồ sơ/phiên chỉ giảm tồn đọng, quá SLA vẫn còn 42.50%. Chỉ phân tầng (cấp 2 và CAM do Phòng Rủi ro AI xét mỗi 7 ngày, cấp 1 chủ hệ thống duyệt trong 2 ngày, Ủy ban chỉ xét cấp 3) mới đưa quá SLA về 0.00%.
 
 ## 3 · Thách thức
 

@@ -81,7 +81,7 @@ Mỗi bạn điền một việc cụ thể mình đã làm cùng một điều 
 ### @thbao4545
 
 - Việc đã làm: viết ba mục cấm trong `ngay-09/cam-su-dung.md` (dữ liệu khách vào AI công cộng, dùng dữ liệu an toàn cho thưởng và điều phối, chatbot tự gửi quyết định bất lợi); dòng T2 TomTat (`CAP_2`, R2a;R2c) gửi TV1 ghép; ghi chép `ngay-09/lab-9.md`; chính sách AI phác thảo `capstone/khung-ai/chinh-sach-ai.md`; chạy KT2 (`ket-qua/kt2-hang-doi.*`) và trả lời Mục 2 gửi TV1. Có dùng trợ lý AI (Claude) để soạn nháp, nguồn ghi trong `lab-9.md`.
-- Điều học được:
+- Điều học được: một mục cấm chỉ có giá trị khi gọi tên dữ liệu, hệ thống cụ thể và nói rõ ai kiểm ở đâu (phiếu tiếp nhận, danh sách biến, nhật ký); "tôn trọng quyền riêng tư" thì không ai kiểm được. Mô phỏng hàng chờ cho thấy đưa mọi hồ sơ lên Ủy ban không an toàn hơn mà chỉ làm 96.67% hồ sơ quá hạn, vì chu kỳ họp 30 ngày dài hơn SLA của cấp thấp; phân tầng mới là cách để Ủy ban dồn thời gian cho hệ thống cấp 3.
 
 ### @Jay-Gabriel
 
