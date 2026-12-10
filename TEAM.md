@@ -75,8 +75,8 @@ Mỗi bạn điền một việc cụ thể mình đã làm cùng một điều 
 
 ### @AnK17-UIT
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Thiết kế phân công song song cho nhóm; hoàn thiện mô hình ba tuyến trong `ngay-09/ba-tuyen.csv` (V1–V7); tiếp nhận và phân cấp đề xuất T1 (BonusFit) trong `ngay-09/tiep-nhan.csv`; lập sổ đăng ký 7 hệ thống AI trong `capstone/khung-ai/so-dang-ky-ai.csv` (chuyển chủ sở hữu A05 về tuyến 1); chạy kiểm toán đồng thuận `kt1_dong_thuan.py` và hoàn thiện Mục 1 trong `ngay-09/lab-9-kiem-toan/tra-loi.md`.
+- Điều học được: Hiểu rõ ranh giới độc lập giữa tuyến 1 (sở hữu rủi ro nghiệp vụ), tuyến 2 (kiểm định độc lập báo cáo CRO, không phê duyệt thay Ủy ban) và tuyến 3 (kiểm toán nội bộ báo cáo UB Kiểm toán HĐQT), cũng như lý do quy tắc phân cấp mơ hồ khiến Fleiss κ chỉ đạt mức vừa phải (0.49) và gây lệch cấp giữa các nhóm.
 
 ### @thbao4545
 
