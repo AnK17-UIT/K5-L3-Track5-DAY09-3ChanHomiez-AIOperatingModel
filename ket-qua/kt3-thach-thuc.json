@@ -1,0 +1,105 @@
+{
+ "nua_dau": {
+  "so_ho_so": 50,
+  "duyet_pct": 72.0,
+  "phut_moi_ho_so": 17.4,
+  "cau_hoi_moi_ho_so": 3.28
+ },
+ "nua_sau": {
+  "so_ho_so": 74,
+  "duyet_pct": 100.0,
+  "phut_moi_ho_so": 4.05,
+  "cau_hoi_moi_ho_so": 0.3
+ },
+ "tra_lai_q1_pct": 28.0,
+ "cau_hoi_giam_lan": 10.93,
+ "so_phat_hien": 40,
+ "so_cao": 14,
+ "cao_chap_nhan_rui_ro_pct": 57.14,
+ "cao_chua_xu_ly": 1,
+ "so_vi_pham_tach_nhiem_vu": 11,
+ "vi_pham_theo_nguoi": {
+  "CHU_HT": 8,
+  "RR_AI": 3
+ },
+ "doi_mo_hinh_pct": 15.0,
+ "vi_pham": [
+  {
+   "ma": "F01",
+   "he_thong": "A11",
+   "cap": "CAP_3",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F04",
+   "he_thong": "A08",
+   "cap": "CAP_3",
+   "muc_do": "CAO",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F07",
+   "he_thong": "A05",
+   "cap": "CAP_3",
+   "muc_do": "CAO",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F08",
+   "he_thong": "A13",
+   "cap": "CAP_3",
+   "muc_do": "CAO",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F10",
+   "he_thong": "A13",
+   "cap": "CAP_3",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "RR_AI"
+  },
+  {
+   "ma": "F11",
+   "he_thong": "A05",
+   "cap": "CAP_3",
+   "muc_do": "CAO",
+   "nguoi_chap_nhan": "RR_AI"
+  },
+  {
+   "ma": "F12",
+   "he_thong": "A05",
+   "cap": "CAP_3",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "RR_AI"
+  },
+  {
+   "ma": "F27",
+   "he_thong": "A13",
+   "cap": "CAP_3",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F31",
+   "he_thong": "A03",
+   "cap": "CAP_2",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F33",
+   "he_thong": "A13",
+   "cap": "CAP_3",
+   "muc_do": "CAO",
+   "nguoi_chap_nhan": "CHU_HT"
+  },
+  {
+   "ma": "F39",
+   "he_thong": "A06",
+   "cap": "CAP_2",
+   "muc_do": "TB",
+   "nguoi_chap_nhan": "CHU_HT"
+  }
+ ]
+}
