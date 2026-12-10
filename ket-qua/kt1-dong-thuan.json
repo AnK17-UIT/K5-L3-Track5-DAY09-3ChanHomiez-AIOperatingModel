@@ -1,0 +1,254 @@
+{
+ "so_de_xuat": 20,
+ "so_nhom": 12,
+ "fleiss_kappa": 0.49,
+ "ci95": [
+  0.34,
+  0.6
+ ],
+ "muc_landis_koch": "vừa phải",
+ "kappa_theo_cap": {
+  "CAM": 0.6,
+  "CAP_3": 0.4,
+  "CAP_2": 0.41,
+  "CAP_1": 0.6
+ },
+ "de_xuat_dong_thuan_thap_nhat": "P05",
+ "P_i_thap_nhat": 0.32,
+ "cap_hay_nham_nhat": "CAP_2–CAP_1",
+ "so_cap_phieu_nham": {
+  "CAP_2–CAP_1": 171,
+  "CAP_3–CAP_2": 162,
+  "CAM–CAP_3": 110,
+  "CAM–CAP_2": 33,
+  "CAP_3–CAP_1": 13,
+  "CAM–CAP_1": 0
+ },
+ "ty_le_phieu_khop_tham_chieu": 74.58,
+ "tung_de_xuat": [
+  {
+   "ma": "P01",
+   "ten": "BonusFit",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAP_3": 10,
+    "CAP_2": 2
+   },
+   "P_i": 0.7,
+   "khop_tham_chieu": 10
+  },
+  {
+   "ma": "P02",
+   "ten": "TomTat",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_2": 10,
+    "CAP_1": 2
+   },
+   "P_i": 0.7,
+   "khop_tham_chieu": 10
+  },
+  {
+   "ma": "P03",
+   "ten": "SacDien",
+   "tham_chieu": "CAP_1",
+   "phieu": {
+    "CAP_2": 1,
+    "CAP_1": 11
+   },
+   "P_i": 0.83,
+   "khop_tham_chieu": 11
+  },
+  {
+   "ma": "P04",
+   "ten": "GiongNoi",
+   "tham_chieu": "CAM",
+   "phieu": {
+    "CAM": 9,
+    "CAP_3": 3
+   },
+   "P_i": 0.59,
+   "khop_tham_chieu": 9
+  },
+  {
+   "ma": "P05",
+   "ten": "XepCa",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAP_3": 5,
+    "CAP_2": 5,
+    "CAP_1": 2
+   },
+   "P_i": 0.32,
+   "khop_tham_chieu": 5
+  },
+  {
+   "ma": "P06",
+   "ten": "DichThuat",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_2": 11,
+    "CAP_1": 1
+   },
+   "P_i": 0.83,
+   "khop_tham_chieu": 11
+  },
+  {
+   "ma": "P07",
+   "ten": "BuonNgu",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAM": 5,
+    "CAP_3": 6,
+    "CAP_2": 1
+   },
+   "P_i": 0.38,
+   "khop_tham_chieu": 6
+  },
+  {
+   "ma": "P08",
+   "ten": "CamXuc",
+   "tham_chieu": "CAM",
+   "phieu": {
+    "CAM": 11,
+    "CAP_3": 1
+   },
+   "P_i": 0.83,
+   "khop_tham_chieu": 11
+  },
+  {
+   "ma": "P09",
+   "ten": "DiemVay",
+   "tham_chieu": "CAM",
+   "phieu": {
+    "CAM": 7,
+    "CAP_3": 4,
+    "CAP_2": 1
+   },
+   "P_i": 0.41,
+   "khop_tham_chieu": 7
+  },
+  {
+   "ma": "P10",
+   "ten": "HoaDon",
+   "tham_chieu": "CAP_1",
+   "phieu": {
+    "CAP_1": 12
+   },
+   "P_i": 1.0,
+   "khop_tham_chieu": 12
+  },
+  {
+   "ma": "P11",
+   "ten": "AnhQuangCao",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_2": 8,
+    "CAP_1": 4
+   },
+   "P_i": 0.52,
+   "khop_tham_chieu": 8
+  },
+  {
+   "ma": "P12",
+   "ten": "KhoaNhanh",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAP_3": 9,
+    "CAP_2": 3
+   },
+   "P_i": 0.59,
+   "khop_tham_chieu": 9
+  },
+  {
+   "ma": "P13",
+   "ten": "DoanhThu",
+   "tham_chieu": "CAP_1",
+   "phieu": {
+    "CAP_1": 12
+   },
+   "P_i": 1.0,
+   "khop_tham_chieu": 12
+  },
+  {
+   "ma": "P14",
+   "ten": "GoiYTip",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_2": 8,
+    "CAP_1": 4
+   },
+   "P_i": 0.52,
+   "khop_tham_chieu": 8
+  },
+  {
+   "ma": "P15",
+   "ten": "LocCV",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAP_3": 10,
+    "CAP_2": 2
+   },
+   "P_i": 0.7,
+   "khop_tham_chieu": 10
+  },
+  {
+   "ma": "P16",
+   "ten": "BienSo",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_3": 1,
+    "CAP_2": 9,
+    "CAP_1": 2
+   },
+   "P_i": 0.56,
+   "khop_tham_chieu": 9
+  },
+  {
+   "ma": "P17",
+   "ten": "GiaTheoMay",
+   "tham_chieu": "CAM",
+   "phieu": {
+    "CAM": 7,
+    "CAP_3": 2,
+    "CAP_2": 3
+   },
+   "P_i": 0.38,
+   "khop_tham_chieu": 7
+  },
+  {
+   "ma": "P18",
+   "ten": "TomTatHop",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_2": 9,
+    "CAP_1": 3
+   },
+   "P_i": 0.59,
+   "khop_tham_chieu": 9
+  },
+  {
+   "ma": "P19",
+   "ten": "GiayPhep",
+   "tham_chieu": "CAP_3",
+   "phieu": {
+    "CAP_3": 5,
+    "CAP_2": 7
+   },
+   "P_i": 0.47,
+   "khop_tham_chieu": 5
+  },
+  {
+   "ma": "P20",
+   "ten": "VaCham",
+   "tham_chieu": "CAP_2",
+   "phieu": {
+    "CAP_3": 1,
+    "CAP_2": 10,
+    "CAP_1": 1
+   },
+   "P_i": 0.68,
+   "khop_tham_chieu": 10
+  }
+ ]
+}

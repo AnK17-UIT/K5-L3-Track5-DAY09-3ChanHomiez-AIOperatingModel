@@ -2,15 +2,15 @@
 
 > Thay mỗi `…` bằng câu trả lời. Giữ nguyên phần chữ trước dấu `:` vì máy chấm đọc theo nhãn. Số lấy từ `ket-qua/`, hai chữ số thập phân.
 
-Nhóm: …
+Nhóm: 3ChanHomiez
 
 ## 1 · Đồng thuận
 
-- Fleiss kappa: …
-- Khoảng tin cậy 95% (thấp, cao): …
-- Đề xuất đồng thuận thấp nhất (mã): …
-- Cặp cấp hay bị nhầm nhất: …
-- Sửa quy tắc nào, sửa câu chữ ra sao để các nhóm bớt lệch nhau: …
+- Fleiss kappa: 0.49
+- Khoảng tin cậy 95% (thấp, cao): 0.34, 0.60
+- Đề xuất đồng thuận thấp nhất (mã): P05
+- Cặp cấp hay bị nhầm nhất: CAP_2–CAP_1
+- Sửa quy tắc nào, sửa câu chữ ra sao để các nhóm bớt lệch nhau: Cần sửa rõ hai nhóm quy tắc. Thứ nhất, sửa R3b để làm rõ "hỗ trợ quyết định về việc làm, thu nhập" bao gồm cả hệ thống chỉ "gợi ý" có thể từ chối nhưng gắn với ưu tiên nhận cuốc hoặc thay đổi thứ tự hàng chờ duyệt (như P05 XepCa, P19 GiayPhep), tránh bị xếp nhầm xuống CAP_2/CAP_1. Thứ hai, bổ sung ví dụ ranh giới rõ cho R2a, R2b, R2c để giảm cặp nhầm nhiều nhất CAP_2–CAP_1 (171 cặp): ghi rõ R2a tính cả dữ liệu gắn với cá nhân như lịch sử chuyến/tip (P14), biển số xe (P16), tên người trong biên bản họp (P18); R2b tính cả ảnh quảng cáo/gợi ý do AI tạo hiển thị cho khách (P11, P14); và R2c áp dụng cho mọi API/công cụ AI bên ngoài kể cả khi dùng nội bộ. Ngoài ra, tách riêng dòng lưu ý ngoại lệ an toàn của CM1 (phát hiện buồn ngủ như P07) để các nhóm không xếp nhầm sang CAM.
 
 ## 2 · Hàng chờ
 
