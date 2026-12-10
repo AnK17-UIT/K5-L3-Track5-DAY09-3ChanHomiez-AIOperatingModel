@@ -90,5 +90,5 @@ Mỗi bạn điền một việc cụ thể mình đã làm cùng một điều 
 
 ### @double-n-021
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: viết đánh giá tác động cho T1 BonusFit (`ngay-09/danh-gia-tac-dong.md`) và cho hệ thống rủi ro cao nhất A08 SafeScore ở phần capstone (`capstone/khung-ai/danh-gia-tac-dong.md`); sàng lọc và ghép dòng T4 GiongNoi (`CAM`, `R0`, `TU_CHOI` theo CM1) vào `ngay-09/tiep-nhan.csv`; chạy kiểm toán `scripts/kt4_so_dang_ky.py` xuất `ket-qua/kt4-so-dang-ky.*`, điền Mục 4 và chủ trì đối chiếu đủ 4 bộ số liệu KT1–KT4 để hoàn thiện Mục 5 (Governance theatre) trong `ngay-09/lab-9-kiem-toan/tra-loi.md`.
+- Điều học được: hiểu rõ sự khác biệt giữa DPIA (tập trung quyền riêng tư dữ liệu) và đánh giá tác động AI (mở rộng sang bất công thu nhập, an toàn lao động/giao thông, quyền khiếu nại và khả năng đảo ngược); nhận diện các dạng governance theatre điển hình (sổ đăng ký chỉ còn đúng 33.33%, câu hỏi giảm 10.93 lần khi duyệt 100%, chuyển kiểm định về CTO, lập hội đồng đạo đức nhưng không họp).
