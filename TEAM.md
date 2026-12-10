@@ -80,7 +80,7 @@ Mỗi bạn điền một việc cụ thể mình đã làm cùng một điều 
 
 ### @thbao4545
 
-- Việc đã làm:
+- Việc đã làm: viết ba mục cấm trong `ngay-09/cam-su-dung.md` (dữ liệu khách vào AI công cộng, dùng dữ liệu an toàn cho thưởng và điều phối, chatbot tự gửi quyết định bất lợi); dòng T2 TomTat (`CAP_2`, R2a;R2c) gửi TV1 ghép; ghi chép `ngay-09/lab-9.md`; chính sách AI phác thảo `capstone/khung-ai/chinh-sach-ai.md`; chạy KT2 (`ket-qua/kt2-hang-doi.*`) và trả lời Mục 2 gửi TV1. Có dùng trợ lý AI (Claude) để soạn nháp, nguồn ghi trong `lab-9.md`.
 - Điều học được:
 
 ### @Jay-Gabriel

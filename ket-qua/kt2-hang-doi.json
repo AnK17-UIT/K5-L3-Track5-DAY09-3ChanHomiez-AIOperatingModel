@@ -1,0 +1,94 @@
+{
+ "so_ho_so": 120,
+ "den_theo_cap": {
+  "CAP_3": 18,
+  "CAP_2": 45,
+  "CAP_1": 50,
+  "CAM": 7
+ },
+ "sla": {
+  "CAP_3": 45,
+  "CAP_2": 21,
+  "CAP_1": 7,
+  "CAM": 14
+ },
+ "mot_cua": {
+  "CAP_3": {
+   "n": 18,
+   "cho_tb": 141.28,
+   "p90": 229,
+   "qua_sla_pct": 83.33
+  },
+  "CAP_2": {
+   "n": 45,
+   "cho_tb": 130.89,
+   "p90": 237,
+   "qua_sla_pct": 97.78
+  },
+  "CAP_1": {
+   "n": 50,
+   "cho_tb": 134.08,
+   "p90": 218,
+   "qua_sla_pct": 100.0
+  },
+  "CAM": {
+   "n": 7,
+   "cho_tb": 101.71,
+   "p90": 179,
+   "qua_sla_pct": 100.0
+  },
+  "TONG": {
+   "n": 120,
+   "cho_tb": 132.07,
+   "p90": 229,
+   "qua_sla_pct": 96.67
+  },
+  "ton_cuoi_nam": 48
+ },
+ "phan_tang": {
+  "CAP_3": {
+   "n": 18,
+   "cho_tb": 16.28,
+   "p90": 28,
+   "qua_sla_pct": 0.0
+  },
+  "CAP_2": {
+   "n": 45,
+   "cho_tb": 2.89,
+   "p90": 6,
+   "qua_sla_pct": 0.0
+  },
+  "CAP_1": {
+   "n": 50,
+   "cho_tb": 2.0,
+   "p90": 2,
+   "qua_sla_pct": 0.0
+  },
+  "CAM": {
+   "n": 7,
+   "cho_tb": 3.0,
+   "p90": 6,
+   "qua_sla_pct": 0.0
+  },
+  "TONG": {
+   "n": 120,
+   "cho_tb": 4.53,
+   "p90": 14,
+   "qua_sla_pct": 0.0
+  },
+  "ton_cuoi_nam": 1
+ },
+ "quet_suc_chua_mot_cua": {
+  "6": 96.67,
+  "7": 95.0,
+  "8": 91.67,
+  "9": 76.67,
+  "10": 50.0,
+  "11": 45.83,
+  "12": 45.0,
+  "13": 43.33,
+  "14": 42.5
+ },
+ "suc_chua_toi_thieu_dat_10pct": null,
+ "qua_sla_thap_nhat_khi_quet": 42.5
+}
