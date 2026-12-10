@@ -85,8 +85,8 @@ Mỗi bạn điền một việc cụ thể mình đã làm cùng một điều 
 
 ### @Jay-Gabriel
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: viết quyết định Ủy ban Quản trị AI trả lại hồ sơ DriverFast v2 trong `ngay-09/hoi-dong.md` (chỉ rõ đủ 5/5 bằng chứng cốt lõi còn thiếu cùng 4 bằng chứng cần cập nhật cho v2/Ba Lan và lộ trình nộp bổ sung); lập và tự kiểm dòng T3 SacDien (`CAP_1`, `R1`, `CHU_HT`, `EV-HS;EV-TDG`) gửi TV1 ghép vào `ngay-09/tiep-nhan.csv`; rà chéo `ngay-09/danh-gia-tac-dong.md` (BonusFit) cho TV4; hoàn thiện mục `## Bộ máy quản trị AI` trong `capstone/van-hanh/charter-v0.md` khớp Ba tuyến của TV1, Chính sách AI của TV2 và Sổ đăng ký AI; chạy `scripts/kt3_thach_thuc.py` xuất `ket-qua/kt3-thach-thuc.json` và `.md`, soạn Mục 3 (`Thách thức`) gửi TV1 ghép và gửi bảng số liệu KT3 đối chiếu báo cáo thường niên cho TV4 làm Mục 5.
+- Điều học được: quản trị AI chỉ có hiệu lực khi bảo đảm tách nhiệm vụ thực chất (người kiểm định độc lập báo cáo CRO thay vì CTO, chủ hệ thống không tự duyệt hay tự chấp nhận rủi ro mức cao) và đo kết quả thách thức thay vì đếm số phiên họp hay số phát hiện trên giấy; trả lại hồ sơ thiếu bằng chứng là quyết định cần thiết để ngăn rủi ro đi vào vận hành.
 
 ### @double-n-021
 
