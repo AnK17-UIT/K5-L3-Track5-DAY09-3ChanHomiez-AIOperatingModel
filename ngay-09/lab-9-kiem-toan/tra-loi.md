@@ -22,11 +22,11 @@ Nhóm: 3ChanHomiez
 
 ## 3 · Thách thức
 
-- Tỷ lệ duyệt nửa đầu và nửa sau (%): …
-- Câu hỏi trên mỗi hồ sơ giảm bao nhiêu lần: …
-- Số lần chấp nhận rủi ro sai thẩm quyền: …
-- Tỷ lệ phát hiện dẫn tới đổi mô hình (%): …
-- Thách thức thật hay đóng dấu, dựa vào số nào: …
+- Tỷ lệ duyệt nửa đầu và nửa sau (%): 72.00%, 100.00%
+- Câu hỏi trên mỗi hồ sơ giảm bao nhiêu lần: 10.93
+- Số lần chấp nhận rủi ro sai thẩm quyền: 11
+- Tỷ lệ phát hiện dẫn tới đổi mô hình (%): 15.00%
+- Thách thức thật hay đóng dấu, dựa vào số nào: Đóng dấu (thiếu thách thức thực chất, nhất là ở nửa cuối năm). Dựa vào số liệu KT3: (1) tỷ lệ duyệt của Ủy ban tăng từ 72.00% (50 hồ sơ, phiên 1–6) lên 100.00% (74 hồ sơ, phiên 7–12, không trả lại hồ sơ nào); (2) thời gian xem xét giảm từ 17.40 xuống 4.05 phút/hồ sơ và câu hỏi trên mỗi hồ sơ giảm 10.93 lần (từ 3.28 xuống 0.30); (3) trong 40 phát hiện của Nhóm Kiểm định, chỉ 15.00% (6/40) dẫn tới đổi mô hình; (4) trong 14 phát hiện mức CAO, có 57.14% (8/14) được xử lý bằng chấp nhận rủi ro và còn 1 phát hiện mức CAO chưa xử lý (F13 trên A05); (5) có 11 lần chấp nhận rủi ro sai thẩm quyền vi phạm tách nhiệm vụ (CHU_HT tự chấp nhận 8 lần, trong đó 4 lần mức CAO trên hệ thống CAP_3 là F04, F07, F08, F33; RR_AI vượt quyền chấp nhận 3 lần trên CAP_3 là F10, F11, F12).
 
 ## 4 · Sổ và production
 

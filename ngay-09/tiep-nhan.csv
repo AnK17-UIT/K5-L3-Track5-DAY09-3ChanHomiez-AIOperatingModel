@@ -1,5 +1,5 @@
 ma,ten,cam,cap,quy_tac,nguoi_phe_duyet,bang_chung,ket_qua,chu_so_huu,tham_dinh_lai
 T1,BonusFit,KHONG,CAP_3,R3a;R3b;R2a;R2b,UB_AI;DPO,EV-HS;EV-AIIA;EV-DPIA;EV-DS;EV-KD;EV-CB;EV-MC;EV-GS;EV-CN;EV-PC;EV-MB,TIEP_NHAN,Giám đốc Vận hành tài xế,2028-03
 T2,TomTat,KHONG,CAP_2,R2a;R2c,RR_AI;DPO,EV-HS;EV-TDG;EV-DPIA;EV-NCC;EV-PC,TIEP_NHAN,Giám đốc Chăm sóc khách hàng,2029-02
-T3,SacDien,…,…,…,…,…,…,…,…
+T3,SacDien,KHONG,CAP_1,R1,CHU_HT,EV-HS;EV-TDG,TIEP_NHAN,Giám đốc Hạ tầng sạc,KHI_DOI_MUC_DICH
 T4,GiongNoi,CO,CAM,R0,RR_AI,EV-HS,TU_CHOI,Giám đốc Chăm sóc khách hàng,KHONG
