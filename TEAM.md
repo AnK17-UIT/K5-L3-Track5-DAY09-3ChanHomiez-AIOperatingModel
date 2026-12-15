@@ -15,7 +15,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 3 | @Jay-Gabriel | | | Ủy ban DriverFast v2 · T3 · rà `danh-gia-tac-dong.md` · Charter (mục Ngày 9) · KT3 |
 | 4 | @double-n-021 | | | Đánh giá tác động BonusFit · T4 · Capstone `danh-gia-tac-dong.md` · KT4 & chủ trì câu 5 (Governance theatre) |
 
-## Kế hoạch làm song song (tốc độ nhanh nhất, không conflict Git)
+## Kế hoạch làm song song
 
 TV1–TV4 tương ứng với STT 1–4 trong bảng trên. Trước khi bắt đầu, mỗi người chạy:
 
@@ -24,6 +24,23 @@ git switch main
 git pull --ff-only origin main
 python3 check_setup.py
 ```
+
+### Rà soát bản đã ghép trên main · dự kiến 25 phút
+
+Các phần bên dưới đã có trên `main`. Giữ người phụ trách theo bảng thành viên và chỉ sửa phần còn thiếu hoặc sai. Các đợt 1–3 bên dưới là danh sách đối chiếu theo từng file.
+
+**Phút 0–10** · Cả bốn chạy lại KT tương ứng ở đợt 3, gửi số liệu cho TV4 ngay khi có rồi rà chéo song song.
+
+| Người rà | Đối chiếu | Gửi nhận xét cho |
+|---|---|---|
+| @AnK17-UIT | Charter và quyết định DriverFast v2 có khớp sơ đồ ba tuyến về quyền duyệt và kiểm định độc lập? | TV3 |
+| @thbao4545 | Bốn dòng tiếp nhận và sổ đăng ký có khớp chính sách về cấp, người duyệt và bằng chứng? | TV1 |
+| @Jay-Gabriel | Hai bản đánh giá tác động có đủ biện pháp, người chịu trách nhiệm và liên kết DPIA? | TV4 |
+| @double-n-021 | Ba mục cấm có nhất quán với chính sách và ghi chép Lab 9? | TV2 |
+
+**Phút 10–20** · Báo “đã rà” hoặc gửi tên file, dòng, căn cứ và đề xuất sửa. Chủ file sửa và chạy lệnh kiểm tương ứng. TV4 đối chiếu mục 5 với KT1–KT4, gửi TV1 sau khi nhóm thống nhất. TV1 ghép các thay đổi ở hai file chung.
+
+**Phút 20–25** · Khi cả nhóm báo xong, TV1 kéo bản mới nhất, chạy `python3 -m labkit` và `python3 -m labkit --capstone`, đối chiếu phần B với `ngay-09/lab-9-kiem-toan/README.md`. Nếu còn lỗi, chuyển đúng chủ file rồi kiểm lại trước khi chốt.
 
 > **Nguyên tắc chống conflict:** Mỗi file chỉ có **1 người chịu trách nhiệm commit**. Với 2 file dùng chung (`ngay-09/tiep-nhan.csv` và `ngay-09/lab-9-kiem-toan/tra-loi.md`), TV2–TV4 gửi phần của mình qua chat nhóm để **TV1 ghép và commit duy nhất**. Không sửa bất kỳ file nào trong `du-lieu/`.
 
@@ -36,7 +53,7 @@ python3 check_setup.py
 | **TV3** `@Jay-Gabriel` | `ngay-09/hoi-dong.md` | Đọc `du-lieu/ho-so-hoi-dong.md`, viết quyết định Ủy ban cho DriverFast v2 (chỉ rõ ≥3/5 bằng chứng cốt lõi còn thiếu), kiểm `python3 scripts/kiem_hoi_dong.py`. Làm dòng **T3 (SacDien)** trên bản cục bộ. | Gửi dòng T3 cho TV1 ghép. Rà chéo `ngay-09/danh-gia-tac-dong.md` của TV4 (đủ ≥3 tác hại, biện pháp, người chịu trách nhiệm, DPIA). |
 | **TV4** `@double-n-021` | `ngay-09/danh-gia-tac-dong.md` | **Bắt đầu ngay từ phút 0** (mục nặng nhất 16đ): đọc phiếu BonusFit và `du-lieu/tom-tat-danh-gia-tac-dong.md`, viết đủ 6 mục trong `danh-gia-tac-dong.md`, kiểm `python3 scripts/kiem_danh_gia.py`. Làm dòng **T4 (GiongNoi)** trên bản cục bộ. | Gửi dòng T4 cho TV1 ghép. Chốt `danh-gia-tac-dong.md` sau khi TV3 rà chéo. |
 
-**Chốt Đợt 1 trước 2:10:** Mỗi người commit đúng file mình sở hữu, chạy `git pull --rebase --autostash origin main && git push origin main`. TV1 pull đủ bài, chạy `python3 -m labkit` tới khi hiện `Sẵn sàng nộp`, push bản sạch kèm `ket-qua/so-dang-ky-lab.md`.
+**Chốt Đợt 1 trước 2:10** · Nếu có sửa, commit đúng file mình sở hữu trên `main`. Khi thư mục làm việc sạch, chạy `git pull --rebase origin main && git push origin HEAD:main`. Nếu có người vừa push trước, kéo lại rồi push, không force push. TV1 pull đủ bài, chạy `python3 -m labkit` tới khi hiện `Sẵn sàng nộp`, push bản sạch kèm `ket-qua/so-dang-ky-lab.md`.
 
 ### Đợt 2 · Capstone (hạn 23:59 cùng ngày; riêng Đánh giá tác động hạn trước Ngày 10)
 
